@@ -12,7 +12,7 @@ we (and assumed others) needed.
    settings must be stored in environment variables
 1. Thou shalt seamlessly work with Travis CI and other cloud CI platforms
 1. Thou shalt not force users to use arcane
-   long_variable_names_just_to_keep_their_settings_organized
+   long_variables_to_keep_their_settings_organized
 1. Thou shalt not require users keep a separate repo or cloud share sync just to
    keep their secure settings updated
 1. Thou shalt not be bound to a single framework like Rails (it should be usable in
