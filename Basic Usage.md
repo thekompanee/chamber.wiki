@@ -21,7 +21,8 @@ That's all you have to do.  In this case (as defined [above](wiki)) will load
 
 You do not have to do anything.  Chamber's Rails plugin will:
 
-* auto-configure itself to point to the `config` directory.
+* auto-configure itself to point to the `config` directory (therefore it
+  would load `<app_base_dir>/config/settings.yml`, etc).
 * use the value of `RAILS_ENV` and/or `Rails.env` to [load settings scoped
   for that environment](wiki)
 * determine the hostname of the system it's running on and [load settings
