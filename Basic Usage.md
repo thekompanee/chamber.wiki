@@ -1,0 +1,35 @@
+## Convention Over Configuration
+
+By default Chamber only needs a base path to look for settings files.  From
+that path it will search for:
+
+* The file `<basepath>/settings.yml`
+* The file `<basepath>/settings.yml.erb`
+* Any files ending in `.yml` or `.yml.erb` in the `<basepath>/settings`
+  directory
+
+## In a Plain Old Ruby Project
+
+```ruby
+Chamber.load basepath: '/path/to/my/application'
+```
+
+That's all you have to do.  In this case (as defined [above](wiki)) will load
+`/path/to/my/application/settings.yml`, etc.
+
+## In a Rails Project
+
+You do not have to do anything.  Chamber's Rails plugin will:
+
+* auto-configure itself to point to the `config` directory.
+* use the value of `RAILS_ENV` and/or `Rails.env` to [load settings scoped
+  for that environment](wiki)
+* determine the hostname of the system it's running on and [load settings
+  scoped to that hostname](wiki)
+
+## In a Rails Engine
+
+Add Chamber to the dummy application just as you would as if it was a
+regular Rails app and it will just work.  You can put your config settings
+in `test/dummy/config/settings.yml` (or `spec/dummy/config/settings.yml`)
+and Chamber will do the right thing.
