@@ -1,0 +1,13 @@
+Gives users an easy way of looking at all of the settings that Chamber knows
+about for a given context.  It will be output as a hash of hashes by default.
+
+* `--as-env`: Instead of outputting the settings as a hash of hashes, convert
+  the settings into environment variable-compatible versions.
+
+  **Example:** `--as-env`
+
+* `--only-secure`: Only displays the settings that are/should be secured.
+
+  **Example:** `--only-sensitive`
+
+**Example:** `chamber show --only-sensitive`
