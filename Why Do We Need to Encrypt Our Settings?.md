@@ -1,5 +1,3 @@
-## Why Do We Need to Encrypt Our Settings?
-
 Certain settings you will want to keep from prying eyes.  Unlike other
 configuration management libraries, Chamber doesn't require you to keep those
 files separate.  You can check *everything* into your repo.
