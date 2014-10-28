@@ -17,5 +17,5 @@ Namespaces also work from the command line:
 chamber show --namespaces $RAILS_ENV
 ```
 
-Settings for a namespace may be specified one of two ways: as a [separate file](wiki)
-or [inline](wiki).
+Settings for a namespace may be specified one of two ways: as a [separate file](File-Based-Namespaces)
+or [inline](Inline-Namespaces).
