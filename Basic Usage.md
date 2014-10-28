@@ -14,7 +14,7 @@ that path it will search for:
 Chamber.load basepath: '/path/to/my/application'
 ```
 
-That's all you have to do.  In this case (as defined [above](wiki)) will load
+That's all you have to do.  In this case (as defined [above](#convention-over-configuration)) will load
 `/path/to/my/application/settings.yml`, etc.
 
 ## In a Rails Project
@@ -24,9 +24,9 @@ You do not have to do anything.  Chamber's Rails plugin will:
 * auto-configure itself to point to the `config` directory (therefore it
   would load `<app_base_dir>/config/settings.yml`, etc).
 * use the value of `RAILS_ENV` and/or `Rails.env` to [load settings scoped
-  for that environment](wiki)
+  for that environment](What-Are-Namespaces%3F)
 * determine the hostname of the system it's running on and [load settings
-  scoped to that hostname](wiki)
+  scoped to that hostname](What-Are-Namespaces%3F)
 
 ## In a Rails Engine
 
