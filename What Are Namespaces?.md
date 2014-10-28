@@ -1,4 +1,4 @@
-If, when running your app, you would like to have certain files loaded only
+If, when running your app, you would like to have certain settings loaded only
 under specific circumstances, you can use Chamber's namespaces.
 
 **Example:**
@@ -9,9 +9,13 @@ Chamber.load( :basepath   => Rails.root.join('config'),
                 :environment => ::Rails.env } )
 ```
 
-For this class, it will not only try and load the file `config/settings.yml`,
-it will _also_ try and load the file `config/settings-<environment>.yml`
-where `<environment>` is whatever Rails environment you happen to be running.
+Namespaces also work from the command line:
 
-Namespaces can be specified one of two ways: as a separate file (above) or 
-[inline](wiki).
+**Example:**
+
+```sh
+chamber show --namespaces $RAILS_ENV
+```
+
+Settings for a namespace may be specified one of two ways: as a [separate file](wiki)
+or [inline](wiki).
