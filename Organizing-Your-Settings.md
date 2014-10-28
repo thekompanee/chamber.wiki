@@ -41,8 +41,7 @@ production:
     _secure_password: my_production_password
 ```
 
-Now, assuming you're running in staging, you can access both `username` and
-`headers` off of `smtp` like so:
+Now you can access both `username` and `headers` off of `smtp`. Assuming you're running in `staging`, your results would look like so:
 
 ```ruby
 Chamber[:smtp][:headers]
