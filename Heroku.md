@@ -28,4 +28,4 @@ And all of your settings will be converted to environment variable versions
 and set on your Heroku app.
 
 _**Note:** For the full set of options, see [The chamber Command Line
-Reference](Command-Line-Reference)._
+Reference](CLI-heroku)._
