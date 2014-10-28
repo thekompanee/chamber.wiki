@@ -1,5 +1,5 @@
 If having a file per namespace value isn't your thing, you can inline your
-namespaces.  Taking the example from [before](wiki), rather than having `settings.yml`,
+namespaces.  Taking the example from [before](File-Based-Namespaces), rather than having `settings.yml`,
 `settings-development.yml`, `settings-test.yml`, `settings-staging.yml` and
 `settings-production.yml`, you could do something like this:
 
@@ -27,4 +27,4 @@ production:
     password: my_production_password`
 ```
 
-Or you can [mix and match](wiki).
+Or you can [mix and match](Mix-and-Match-Namespace-Strategies).
