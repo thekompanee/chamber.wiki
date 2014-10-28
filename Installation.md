@@ -26,7 +26,7 @@ chamber init
 This does a few things:
 
 * creates a public key called `.chamber.pem.pub`
-* creates a [protected key](#protected-key) called `.chamber.pem.enc`
+* creates a [protected key](Protected-Keys) called `.chamber.pem.enc`
 * creates a private key called `.chamber.pem`
 * adds the protected and private keys to your `.gitignore` file so they
   aren't accidentally checked in
