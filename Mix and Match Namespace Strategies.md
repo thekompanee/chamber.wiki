@@ -1,5 +1,5 @@
-You can even mix and match between the [inline](wiki) style and
-the [file-based](wiki) style.
+You can even mix and match between the [inline](Inline-Namespaces) style and
+the [file-based](File-Based-Namespaces) style.
 
 ```yaml
 # settings.yml
@@ -31,4 +31,4 @@ smtp:
 The above will yield the results you would expect, but allows you to keep the production
 values in a separate file which can be secured separately. Although I would
 recommend keeping everything together and just [encrpyting your sensitive
-info](#securing-your-settings)
+info](Encrypting-Your-Settings)
