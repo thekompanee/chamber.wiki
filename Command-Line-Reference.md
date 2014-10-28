@@ -17,7 +17,7 @@ Each of the commands described below takes a few common options.
   **Example:** `--rootpath=/path/to/my/application`
 
 * `--basepath` (or `-b`): Sets the base path that Chamber will use to look for
-  its [common settings files](#convention-over-configuration).
+  its [common settings files](Basic-Usage#convention-over-configuration).
 
   **Example:** `--basepath=/path/to/my/application`
 
