@@ -6,7 +6,7 @@ about for a given context.  It will be output as a hash of hashes by default.
 
   **Example:** `--as-env`
 
-* `--only-secure`: Only displays the settings that are/should be secured.
+* `--only-sensitive`: Only displays the settings that are/should be secured.
 
   **Example:** `--only-sensitive`
 
