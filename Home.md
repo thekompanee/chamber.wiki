@@ -23,3 +23,15 @@ management library.
 1. Thou shalt easily integrate with Capistrano for deployments
 1. Thou shalt be [well documented](https://github.com/thekompanee/chamber/wiki/) with full test coverage
 1. Thou shalt not have to worry about [accidentally committing secure settings](https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook)
+
+## Credits
+
+![The Kompanee](http://www.thekompanee.com/wp-content/themes/kompanee-2013/images/kompanee-logo.png)
+
+Chamber is maintained and funded by [The Kompanee, Ltd.](http://www.thekompanee.com/)
+
+The names and logos for The Kompanee are trademarks of The Kompanee, Ltd.
+
+## License
+
+Chamber is free software, and may be redistributed under the terms specified in the [LICENSE](https://github.com/thekompanee/chamber/blob/master/LICENSE) file.
