@@ -1,5 +1,5 @@
 Chamber integration is officially built into
-[overcommit](https://github.com/causes/overcommit).  You can enable it by
+[overcommit](https://github.com/brigade/overcommit).  You can enable it by
 creating an `.overcommit.yml` file and adding:
 
 ```yaml
