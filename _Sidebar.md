@@ -1,5 +1,5 @@
 1. Introduction
-    1. [Why _Another_ Configuration Management Gem?](https://github.com/thekompanee/chamber/wiki/Why-ANOTHER-Configuration-Management-Gem%3F)
+    1. [Gem Comparison](https://github.com/thekompanee/chamber/wiki/Gem-Comparison)
     1. [Doesn't Rails Do This Already?]()
 1. [Installation](https://github.com/thekompanee/chamber/wiki/Installation)
     1. [Basic Usage](https://github.com/thekompanee/chamber/wiki/Basic-Usage)
@@ -8,6 +8,8 @@
     1. [In a Rails Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-rails-project)
     1. [In a Rails Engine](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-rails-engine)
 1. [Accessing Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Settings)
+1. Formatting Settings
+    1. [Why YAML?](https://github.com/thekompanee/chamber/wiki/Why-YAML)
 1. Securing Your Settings
     1. [Rationale](https://github.com/thekompanee/chamber/wiki/Rationale)
     1. [Encrypting Your Settings](https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings)
