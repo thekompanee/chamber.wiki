@@ -25,3 +25,5 @@ or via object notation syntax:
 Chamber.env.smtp.server
 # => example.com
 ```
+
+> __Note:__ The entirety of the Wiki will use object notation for consistency.

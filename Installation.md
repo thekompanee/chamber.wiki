@@ -16,6 +16,8 @@ Or install it yourself as:
 $ gem install chamber
 ```
 
+## Initialization
+
 Once the gem is installed, you'll want to add it to your project.  To do this,
 type:
 
@@ -25,12 +27,66 @@ chamber init
 
 This does a few things:
 
-* creates a public key called `.chamber.pem.pub`
-* creates a [protected key](Protected-Keys) called `.chamber.pem.enc`
-* creates a private key called `.chamber.pem`
-* adds the protected and private keys to your `.gitignore` file so they
+* creates a [public key](Keypair-Encryption) called `.chamber.pem.pub`
+* creates a [private key](Keypair-Encryption) called `.chamber.pem`
+* creates a [encrypted version](Keypair-Encryption) of the private key called
+  `.chamber.pem.enc`
+* adds standard chamber key filename formats to your `.gitignore` file so they
   aren't accidentally checked in
-* creates a `settings.yml` file to get you started
+* creates a `settings.yml` template file to get you started
 
-_Note: *Keep the private key safe* since anyone who has it will be able to
-decrypt any settings that Chamber encrypts for you._
+> _Note:_ **Keep the private key safe** since anyone who has it will be able to
+decrypt any settings that Chamber encrypts for you.
+
+For more information on `chamber init`, including its additional super powers,
+check out its [documentation][chamber-init]
+
+## Project Integrations
+
+Next up, we need to have Chamber automatically load your settings from your
+project.  Depending on your project type, the method will be slightly different,
+but in most cases it requires no code.
+
+### In a Ruby Project or Ruby Gem
+
+```ruby
+Chamber.load basepath: '/path/to/my/application'
+```
+
+That's all you have to do.
+
+Which settings will it load?  As mentioned [here](File-Layout), Chamber will
+load `/path/to/my/application/settings.yml`, as well as the other files
+mentioned on that page.
+
+### In a Rails Project
+
+You do not have to do anything.  Chamber's Rails plugin will:
+
+* auto-configure itself to point to the `config` directory (therefore it
+  would load `<app_base_dir>/config/settings.yml`, etc).
+* use the value of `RAILS_ENV` and/or `Rails.env` to
+  [load settings scoped for that environment](What-Are-Namespaces%3F)
+* determine the hostname of the system it's running on and
+  [load settings scoped to that hostname](What-Are-Namespaces%3F)
+
+### In a Rails Engine
+
+Add Chamber to the dummy application just as you would as if it was a
+regular Rails app and it will just work.  You can put your config settings
+in `test/dummy/config/settings.yml` (or `spec/dummy/config/settings.yml`)
+and Chamber will do the right thing.
+
+### In a Sinatra Project
+
+\# TODO
+
+### In a Padrino Project
+
+\# TODO
+
+### In a Hamani Project
+
+\# TODO
+
+[chamber-init]: https://github.com/thekompanee/chamber/wiki/CLI-init
