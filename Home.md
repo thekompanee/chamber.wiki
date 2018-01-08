@@ -1,39 +1,71 @@
-Chamber is the auto-encrypting, extremely organizable, Heroku-loving, CLI-having,
-non-extra-repo-needing, non-Rails-specific-ing, CI-serving configuration
-management library.
+Chamber is the auto-encrypting, extremely organizable, Heroku-loving,
+CLI-having, non-extra-repo-needing, non-Rails-specific-ing, CI-serving
+configuration management library.
 
-[![TrueFact](https://cloud.githubusercontent.com/assets/285582/4803823/ad8110fa-5e5e-11e4-90d6-59320045a786.png)](https://www.youtube.com/watch?v=NNG1OoH2RwE)
+We [looked at all of the options out there][comparison] and thought something
+was still missing, so we wrote Chamber.  We made it with lots of ❤ and we hope
+you like it as much as we do.
 
-**Our Ten Commandments of Configuration Management**
+## Our Ten Commandments of Configuration Management
 
-<img src="https://akiajm7spx4gtbhaxe3qcomhaystacksoftwarearp.s3.amazonaws.com/photos/readmes/ten-commandments.png" align="right" />
+<img src="https://kompanee-public-assets.s3.amazonaws.com/readmes/chamber-ten-commandments.png" align="right" />
 
-1. Thou shalt be configurable, but [use conventions so that configuration isn't
-   necessary](https://github.com/thekompanee/chamber/wiki/Basic-Usage#convention-over-configuration)
-1. Thou shalt [seamlessly work with Heroku](https://github.com/thekompanee/chamber/wiki/Heroku) or other deployment platforms, where custom
-   settings must be stored in [environment variables](https://github.com/thekompanee/chamber/wiki/Environment-Variable-Compatibility)
-1. Thou shalt seamlessly work with [Travis CI](https://github.com/thekompanee/chamber/wiki/TravisCI) and other cloud CI platforms
+1. Thou shalt be configurable, but [use conventions][zero-conf] so that
+   configuration isn't necessary
+1. Thou shalt seamlessly work [with Heroku][heroku] or other deployment
+   platforms, where custom settings must be stored in
+   [environment variables][env-vars]
+1. Thou shalt seamlessly work with [Travis CI][travis] and other cloud CI
+   platforms
 1. Thou shalt not force users to use arcane
-   [long_variables_to_keep_their_settings_organized](https://github.com/thekompanee/chamber/wiki/Accessing-Settings)
-1. Thou shalt not require users keep a separate repo or cloud share sync [just to
-   keep their secure settings updated](https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings)
-1. Thou shalt not be bound to a single framework like Rails (it should be usable [in
-   plain Ruby projects](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-plain-old-ruby-project))
-1. Thou shalt have an [easy-to-use CLI](https://github.com/thekompanee/chamber/wiki/Command-Line-Reference) for scripting
-1. Thou shalt easily integrate with Capistrano for deployments
-1. Thou shalt be [well documented](https://github.com/thekompanee/chamber/wiki/) with full test coverage
-1. Thou shalt not have to worry about [accidentally committing secure settings](https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook)
+   [long_variables_to_keep_their_settings_organized][accessing]
+1. Thou shalt not require users keep a separate repo or cloud share sync just to
+   [keep their secure settings updated][encryption]
+1. Thou shalt not be bound to a single framework like Rails (it should be usable
+   in other frameworks as well as [in plain Ruby projects][plain-ruby])
+1. Thou shalt have an [easy-to-use CLI][cli] for scripting
+1. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+1. Thou shalt be [well][inch] [documented][wiki] with full test coverage
+1. Thou shalt not have to worry about [accidentally committing][commit-hook]
+   secure settings
+
+## Basic Usage
+
+You can view our Basic Usage Guide [here][basic-usage].  Otherwise, feel
+free to browse the wiki using the table of contents to the right.
 
 ## Credits
 
-Chamber was written by Jeff Felchner and Mark McEahern.
+Chamber was written by [Jeff Felchner][jeff-profile] and
+[Mark McEahern][mark-profile]
 
-![The Kompanee](https://www.dropbox.com/s/86jfka1d6bhv8as/kompanee-text-black.png?dl=1)
+![The Kompanee][kompanee-logo]
 
-Chamber is maintained and funded by [The Kompanee, Ltd.](http://www.thekompanee.com/)
+Chamber is maintained and funded by [The Kompanee, Ltd.][kompanee-site]
 
 The names and logos for The Kompanee are trademarks of The Kompanee, Ltd.
 
 ## License
 
-Chamber is Copyright © 2014 Jeff Felchner and Mark McEahern. It is free software, and may be redistributed under the terms specified in the [LICENSE](https://github.com/thekompanee/chamber/blob/master/LICENSE) file.
+Chamber is Copyright © 2014-2018 Jeff Felchner and Mark McEahern. It is free
+software, and may be redistributed under the terms specified in the
+[LICENSE][license] file.
+
+[accessing]:     https://github.com/thekompanee/chamber/wiki/Accessing-Settings
+[basic-usage]:   https://github.com/thekompanee/chamber/wiki/Basic-Usage
+[cli]:           https://github.com/thekompanee/chamber/wiki/Command-Line-Reference
+[commit-hook]:   https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook
+[comparison]:    https://github.com/thekompanee/chamber/wiki/Gem-Comparison
+[encryption]:    https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings
+[env-vars]:      https://github.com/thekompanee/chamber/wiki/Environment-Variable-Compatibility
+[heroku]:        https://github.com/thekompanee/chamber/wiki/Heroku
+[inch]:          https://inch-ci.org/github/thekompanee/chamber
+[jeff-profile]:  https://github.com/jfelchner
+[kompanee-logo]: https://kompanee-public-assets.s3.amazonaws.com/readmes/kompanee-horizontal-black.png
+[kompanee-site]: http://www.thekompanee.com
+[license]:       https://github.com/thekompanee/chamber/blob/master/LICENSE.txt
+[mark-profile]:  https://github.com/m5rk
+[plain-ruby]:    https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-plain-old-ruby-project
+[travis]:        https://github.com/thekompanee/chamber/wiki/TravisCI
+[wiki]:          https://github.com/thekompanee/chamber/wiki/
+[zero-conf]:     https://github.com/thekompanee/chamber/wiki/Basic-Usage#convention-over-configuration
