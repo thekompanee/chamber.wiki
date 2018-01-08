@@ -1,12 +1,13 @@
-1. Introduction
-    1. [Gem Comparison](https://github.com/thekompanee/chamber/wiki/Gem-Comparison)
-    1. [Doesn't Rails Do This Already?]()
+1. [Gem Comparison](https://github.com/thekompanee/chamber/wiki/Gem-Comparison)
 1. [Installation](https://github.com/thekompanee/chamber/wiki/Installation)
     1. [Basic Usage](https://github.com/thekompanee/chamber/wiki/Basic-Usage)
-    1. [Convention Over Configuration](https://github.com/thekompanee/chamber/wiki/Basic-Usage#convention-over-configuration)
-    1. [In a Plain Old Ruby Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-plain-old-ruby-project)
+    1. [Zero Configuration](https://github.com/thekompanee/chamber/wiki/Basic-Usage#zero-configuration)
+    1. [In a Ruby Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-ruby-project-or-ruby-gem)
     1. [In a Rails Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-rails-project)
     1. [In a Rails Engine](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-rails-engine)
+    1. [In a Sinatra Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-sinatra-project)
+    1. [In a Padrino Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-padrino-project)
+    1. [In a Hamani Project](https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-hamani-project)
 1. [Accessing Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Settings)
 1. Formatting Settings
     1. [Why YAML?](https://github.com/thekompanee/chamber/wiki/Why-YAML)
