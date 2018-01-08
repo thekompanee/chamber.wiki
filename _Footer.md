@@ -1,1 +1,1 @@
-![The Kompanee](https://www.dropbox.com/s/lh0bwdrxuennyzb/kompanee-text-black-with-copyright.png?dl=1)
+<img src="https://kompanee-public-assets.s3.amazonaws.com/readmes/kompanee-text-black-on-transparent-50px.png" height="35" align="left" alt="Kompanee Logo" /> Copyright &copy;2018
