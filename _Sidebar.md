@@ -10,7 +10,6 @@
 1. Basics
     1. [File Layout](https://github.com/thekompanee/chamber/wiki/File-Layout)
     1. [Defining Settings](https://github.com/thekompanee/chamber/wiki/Defining-Settings)
-        1. [Best Practices](https://github.com/thekompanee/chamber/wiki/Organizing-Your-Settings)
     1. [Accessing Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Settings)
     1. [Namespace Basics](https://github.com/thekompanee/chamber/wiki/What-Are-Namespaces%3F)
         1. [Inline Definitions](https://github.com/thekompanee/chamber/wiki/Inline-Namespaces)
