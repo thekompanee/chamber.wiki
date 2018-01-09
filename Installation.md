@@ -27,10 +27,10 @@ chamber init
 
 This does a few things:
 
-* creates a [public key](Keypair-Encryption) called `.chamber.pem.pub`
-* creates a [private key](Keypair-Encryption) called `.chamber.pem`
-* creates a [encrypted version](Keypair-Encryption) of the private key called
-  `.chamber.pem.enc`
+* creates a [public key](Keypair-Encryption#the-public-key) called `.chamber.pem.pub`
+* creates a [private key](Keypair-Encryption#the-private-key) called `.chamber.pem`
+* creates a [encrypted version](Keypair-Encryption#the-encrypted-private-key) of
+  the private key called `.chamber.pem.enc`
 * adds standard chamber key filename formats to your `.gitignore` file so they
   aren't accidentally checked in
 * creates a `settings.yml` template file to get you started

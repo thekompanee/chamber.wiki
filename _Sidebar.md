@@ -26,12 +26,14 @@
     1. [ERB Preprocessing](https://github.com/thekompanee/chamber/wiki/ERB-Preprocessing)
 1. Accessing Settings
     1. [Predicate Methods](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
+1. [Verifying Settings](https://github.com/thekompanee/chamber/wiki/Verifying-Settings)
 1. Namespaces
     1. [Per-Host Settings](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
 1. Environment Variables
     1. [Coercions](https://github.com/thekompanee/chamber/wiki/Environment-Variable-Coercions)
 1. Encryption
-    1. [Keypair Encryption](https://github.com/thekompanee/chamber/wiki/Protected-Keys)
+    1. [Keypair Encryption](https://github.com/thekompanee/chamber/wiki/Keypair-Encryption)
+    1. [What Keys Can Do](https://github.com/thekompanee/chamber/wiki/What-Keys-Can-Do)
     1. [Using Namespaced Keys](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
     1. [Keys From Environment](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
 1. Integrations
