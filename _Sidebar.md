@@ -14,9 +14,9 @@
     1. [Namespace Basics](https://github.com/thekompanee/chamber/wiki/Namespace-Basics)
         1. [Inline Namespaces](Namespace-Basics#inline-namespaces)
         1. [Host-Based Settings](Namespace-Basics#why-namespaces)
-    1. [Encryption Basics](https://github.com/thekompanee/chamber/wiki/Rationale)
-        1. [Encrypting Your Settings](https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings)
-        1. [Accessing Encrypted Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Secure-Settings)
+    1. [Encryption Basics](https://github.com/thekompanee/chamber/wiki/Encryption-Basics)
+        1. [Encrypting Your Settings](Encryption-Basics#encrypting-your-settings)
+        1. [Accessing Encrypted Settings](Encryption-Basics#accessing-encrypted-settings)
     1. [Environment Variables](https://github.com/thekompanee/chamber/wiki/Environment-Variables)
 1. Formatting Settings
     1. [Why YAML?](https://github.com/thekompanee/chamber/wiki/Why-YAML)
@@ -34,6 +34,7 @@
 1. Encryption
     1. [Keypair Encryption](https://github.com/thekompanee/chamber/wiki/Keypair-Encryption)
     1. [What Keys Can Do](https://github.com/thekompanee/chamber/wiki/What-Keys-Can-Do)
+    1. [Encrypting Nested Structures](Encrypting-Nested-Structures)
     1. [Using Namespaced Keys](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
     1. [Keys From Environment](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
 1. Integrations
