@@ -11,10 +11,9 @@
     1. [File Layout](https://github.com/thekompanee/chamber/wiki/File-Layout)
     1. [Defining Settings](https://github.com/thekompanee/chamber/wiki/Defining-Settings)
     1. [Accessing Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Settings)
-    1. [Namespace Basics](https://github.com/thekompanee/chamber/wiki/What-Are-Namespaces%3F)
-        1. [Inline Definitions](https://github.com/thekompanee/chamber/wiki/Inline-Namespaces)
-        1. [File Definitions](https://github.com/thekompanee/chamber/wiki/File-Based-Namespaces)
-        1. [Mix and Match](https://github.com/thekompanee/chamber/wiki/Mix-and-Match-Namespace-Strategies)
+    1. [Namespace Basics](https://github.com/thekompanee/chamber/wiki/Namespace-Basics)
+        1. [Inline Namespaces](Namespace-Basics#inline-namespaces)
+        1. [Host-Based Settings](Namespace-Basics#why-namespaces)
     1. [Encryption Basics](https://github.com/thekompanee/chamber/wiki/Rationale)
         1. [Encrypting Your Settings](https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings)
         1. [Accessing Encrypted Settings](https://github.com/thekompanee/chamber/wiki/Accessing-Secure-Settings)
@@ -27,7 +26,9 @@
     1. [Predicate Methods](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
 1. [Verifying Settings](https://github.com/thekompanee/chamber/wiki/Verifying-Settings)
 1. Namespaces
-    1. [Per-Host Settings](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
+    1. [File-Based Namespaces](https://github.com/thekompanee/chamber/wiki/File-Based-Namespaces)
+    1. [Mix and Match](https://github.com/thekompanee/chamber/wiki/Mix-and-Match-Namespace-Strategies)
+    1. [Custom Namespaces](https://github.com/thekompanee/chamber/wiki/Custom-Namespaces)
 1. Environment Variables
     1. [Coercions](https://github.com/thekompanee/chamber/wiki/Environment-Variable-Coercions)
 1. Encryption

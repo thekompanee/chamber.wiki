@@ -1,14 +1,72 @@
-Let's say you load your settings like so:
+So far we've only looked at what we call "Inline Namespaces", where the
+namespaces are nested inside a settings file, but Chamber also allows you to
+completely separate a namespace into another file.
 
-```ruby
-Chamber.load( :basepath   => Rails.root.join('config'),
-              :namespaces => {
-                :environment => ::Rails.env } )
+If we were using one of our offical plugins, which loads a namespace for the
+environment as well as a namespace for the current hostname, Chamber attempts to
+auto-detect other files you might want to load.
+
+## Example
+
+For this example we're going to assume we're loading a Rails app in
+`development` and that our hostname is `devbox`.
+
+While Chamber will _always_ load `settings.yml` if it exists, when namespaces
+are specified, it would also attempt to load:
+
+* `settings-development.yml`
+* `settings-development.yml.erb`
+* `settings-devbox.yml`
+* `settings-devbox.yml.erb`
+
+This also goes for any files in your `settings` subdirectory.  Each file gets
+this treatment.  If your `settings` subdirectory looked like this:
+
+```
+<basepath>/settings
+|
+|-- email
+|    |
+|    |-- addresses.yml
+|    |-- smtp
+|         |
+|         |-- servers.yml
+|
+|-- http
+|    |
+|    |-- main.yml
+|
+|-- sidekiq
+|    |
+|    |-- queues.yml
+|
+|-- redis.yml.erb
 ```
 
-During the load process, Chamber will not only try and load the file `config/settings.yml`,
-it will _also_ try and load the file `config/settings-<environment>.yml`
-where `<environment>` is whatever Rails environment you happen to be running.
+Chamber will load:
 
-If a file existed at `config/settings/amazon-s3.yml`, then Chamber would also try to load
-`config/settings/amazon-s3-<environment>.yml`.
+* `settings/email/addresses.yml`
+* `settings/email/addresses-development.yml`
+* `settings/email/addresses-devbox.yml`
+* `settings/email/smtp/servers.yml`
+* `settings/email/smtp/servers-development.yml`
+* `settings/email/smtp/servers-devbox.yml`
+* `settings/http/main.yml`
+* `settings/http/main-development.yml`
+* `settings/http/main-devbox.yml`
+* `settings/sidekiq/queues.yml`
+* `settings/sidekiq/queues-development.yml`
+* `settings/sidekiq/queues-devbox.yml`
+* `settings/redis.yml`
+* `settings/redis-development.yml`
+* `settings/redis-devbox.yml`
+
+in that order.  The settings in any later files will override settings in any
+earlier files.
+
+This file-based approach is more commonly used to keep all your production
+settings in separate files which are stored outside the repository.  However
+with Chamber that is not a use case we find useful since you can just
+[encrypt your settings]() using a [namespace key]().
+
+In general, most Chamber users always use inline namespaces.
