@@ -9,8 +9,11 @@ Let's walk through how you might use Chamber to configure your SMTP settings:
 ```yaml
 # config/settings.yml
 
-stuff:
-  not: "Not Related to SMTP"
+redis:
+  url: 'redis://cache.example.com'
+
+database:
+  url: 'https://db.example.com'
 ```
 
 ```yaml
@@ -31,25 +34,26 @@ development:
 staging:
   <<: *shared
   smtp:
-    _secure_username: my_staging_user
-    _secure_password: my_staging_password
+    username: my_staging_user
+    password: my_staging_password
 
 production:
   <<: *shared
   smtp:
-    _secure_username: my_production_user
-    _secure_password: my_production_password
+    username: my_production_user
+    password: my_production_password
 ```
 
-Now you can access both `username` and `headers` off of `smtp`. Assuming you're running in `staging`, your results would look like so:
+Now you can access `username`, `password` and `headers` off of `smtp`. Assuming
+you're running in `staging`, your results would look like so:
 
 ```ruby
-Chamber[:smtp][:headers]
+Chamber.env.smtp.headers
 # => { X-MYAPP-NAME: 'My Application Name', X-MYAPP-STUFF: 'Other Stuff' }
 
-Chamber[:smtp][:username]
+Chamber.env.smtp.username
 # => my_staging_username
 
-Chamber[:smtp][:password]
+Chamber.env.smtp.password
 # => my_staging_password
 ```
