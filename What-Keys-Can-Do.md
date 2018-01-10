@@ -126,7 +126,7 @@ Running `chamber sign` will create a signature file (in this case
 
 ```txt
 Signed By:  Jeff Felchner
-Signed Via: .chamber-signature.pem
+Signed Via: .chamber.signature.pem
 Signed At:  2017-01-01 00:00:00 UTC
 
 -----BEGIN CHAMBER SIGNATURE-----

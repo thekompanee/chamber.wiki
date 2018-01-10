@@ -25,7 +25,7 @@
     1. [Dynamic Templating](ERB-Preprocessing#dynamic-templating)
 1. Accessing Settings
     1. [Predicate Methods](Predicate-Methods)
-1. [Verifying Settings](https://github.com/thekompanee/chamber/wiki/Verifying-Settings)
+1. [Verifying Settings](Verifying-Settings)
 1. Namespaces
     1. [File-Based Namespaces](https://github.com/thekompanee/chamber/wiki/File-Based-Namespaces)
     1. [Mix and Match](https://github.com/thekompanee/chamber/wiki/Mix-and-Match-Namespace-Strategies)
@@ -52,6 +52,7 @@
 1. [Command Line Reference](https://github.com/thekompanee/chamber/wiki/Command-Line-Reference)
     1. [init](https://github.com/thekompanee/chamber/wiki/CLI-init)
     1. [show](https://github.com/thekompanee/chamber/wiki/CLI-show)
+    1. [rekey](https://github.com/thekompanee/chamber/wiki/CLI-rekey)
     1. [files](https://github.com/thekompanee/chamber/wiki/CLI-files)
     1. [sign](https://github.com/thekompanee/chamber/wiki/CLI-sign)
     1. [secure](https://github.com/thekompanee/chamber/wiki/CLI-secure)
