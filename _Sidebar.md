@@ -1,5 +1,5 @@
 1. [Gem Comparison](Gem-Comparison)
-1. [12-Factor Apps]()
+1. [12-Factor Apps](12-Factor-Apps)
 1. [Installation](Installation)
     1. [Initialization](Installation#initialization)
     1. [In a Ruby Project](Installation#in-a-ruby-project-or-ruby-gem)
@@ -20,8 +20,6 @@
         1. [Accessing Encrypted Settings](Encryption-Basics#accessing-encrypted-settings)
     1. [Environment Variables](https://github.com/thekompanee/chamber/wiki/Environment-Variables)
 1. Formatting Settings
-    1. [Why YAML?](https://github.com/thekompanee/chamber/wiki/Why-YAML)
-        1. [DRYing Up Shared Settings](https://github.com/thekompanee/chamber/wiki/DRYing-Up-Your-Shared-Settings)
     1. [ERB Preprocessing](https://github.com/thekompanee/chamber/wiki/ERB-Preprocessing)
 1. Accessing Settings
     1. [Predicate Methods](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
@@ -46,13 +44,14 @@
 1. Advanced Usage
     1. [Manually Specifying Settings Files](https://github.com/thekompanee/chamber/wiki/Manually-Specifying-Settings-Files)
     1. [Outputting Your Settings](https://github.com/thekompanee/chamber/wiki/Outputting-Your-Settings)
-    1. [Extending Chamber](https://github.com/thekompanee/chamber/wiki/Extending-Chamber)
     1. [Specifying Multiple Namespaces](https://github.com/thekompanee/chamber/wiki/Specifying-Multiple-Namespaces)
     1. [Handling Duplicates/Collisions](https://github.com/thekompanee/chamber/wiki/Handling-Duplicates-Collisions)
+    1. [Extending Chamber](https://github.com/thekompanee/chamber/wiki/Extending-Chamber)
 1. [Command Line Reference](https://github.com/thekompanee/chamber/wiki/Command-Line-Reference)
     1. [init](https://github.com/thekompanee/chamber/wiki/CLI-init)
     1. [show](https://github.com/thekompanee/chamber/wiki/CLI-show)
     1. [files](https://github.com/thekompanee/chamber/wiki/CLI-files)
+    1. [sign](https://github.com/thekompanee/chamber/wiki/CLI-sign)
     1. [secure](https://github.com/thekompanee/chamber/wiki/CLI-secure)
     1. [compare](https://github.com/thekompanee/chamber/wiki/CLI-compare)
     1. [heroku](https://github.com/thekompanee/chamber/wiki/CLI-heroku)
