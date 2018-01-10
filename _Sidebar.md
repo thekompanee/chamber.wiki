@@ -37,7 +37,8 @@
     1. [Keypair Encryption](Keypair-Encryption)
     1. [What Keys Can Do](What-Keys-Can-Do)
     1. [Encrypting Nested Structures](Encrypting-Nested-Structures)
-    1. [Using Namespaced Keys](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
+    1. [Namespaced Key Pairs](Namespaced-Key-Pairs)
+    1. [Re-Securing](Re-Securing)
     1. [Keys From Environment](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
 1. Integrations
     1. [Git Commit Hook](https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook)

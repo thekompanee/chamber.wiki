@@ -68,6 +68,6 @@ This file-based approach is more commonly used to keep all your production
 settings in separate files which are then stored outside the repository.
 However with Chamber that is not a use case we find useful since you can just
 [encrypt your settings](Encryption-Basics#encrypting-your-settings) using
-a [namespace key](Namespaced-Keys).
+a [namespace key pair](Namespaced-Key-Pairs).
 
 In general, most Chamber users always use inline namespaces.

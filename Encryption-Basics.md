@@ -9,7 +9,7 @@ a Dropbox share.  In either case, you'd then symlink the files from their
 locations into your application.  What. A. Pain.
 
 Chamber uses public/private encryption keys to seamlessly store any of your
-configuration values as encrypted text.  The only file that needs to be synced
+settings values as encrypted text.  The only file that needs to be synced
 *once* between developers is the private key.
 
 ## Just Getting Started?
@@ -31,9 +31,8 @@ check out [What Keys Can Do](What-Keys-Can-Do).
 
 ### Encrypting Your Settings
 
-When you create your configuration YAML file (or add a new setting to an
-existing one), you can add a secure key by prefixing the key name with
-`_secure_`, like so:
+When you create your YAML file (or add a new setting to an existing one), you
+can add a secure key by prefixing the key name with `_secure_`, like so:
 
 ```yaml
 # settings.yml
