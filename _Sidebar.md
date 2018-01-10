@@ -18,11 +18,11 @@
     1. [Encryption Basics](Encryption-Basics)
         1. [Encrypting Your Settings](Encryption-Basics#encrypting-your-settings)
         1. [Accessing Encrypted Settings](Encryption-Basics#accessing-encrypted-settings)
-    1. [Environment Variables](https://github.com/thekompanee/chamber/wiki/Environment-Variables)
+    1. [Environment Variables](Environment-Variables)
 1. Defining Settings
-    1. [ERB Preprocessing](https://github.com/thekompanee/chamber/wiki/ERB-Preprocessing)
-    1. [Runtime Values](https://github.com/thekompanee/chamber/wiki/ERB-Preprocessing#runtime-values)
-    1. [Dynamic Templating](https://github.com/thekompanee/chamber/wiki/ERB-Preprocessing#dynamic-templating)
+    1. [ERB Preprocessing](ERB-Preprocessing)
+    1. [Runtime Values](ERB-Preprocessing#runtime-values)
+    1. [Dynamic Templating](ERB-Preprocessing#dynamic-templating)
 1. Accessing Settings
     1. [Predicate Methods](https://github.com/thekompanee/chamber/wiki/Predicate-Methods)
 1. [Verifying Settings](https://github.com/thekompanee/chamber/wiki/Verifying-Settings)
