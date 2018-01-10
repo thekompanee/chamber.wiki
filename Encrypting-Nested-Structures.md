@@ -1,6 +1,9 @@
-If you have a bit of structure that you _absolutely must_ keep from prying eyes,
-simply add the `_secure_` onto the top level hash key and Chamber will work just
-as you'd expect.
+One of the great things about Chamber is that it gives you both security and
+readability in your settings files, but there are certainly cases where you may
+_want_ to obfuscate the structure of some of your settings.
+
+If this is your use case, Chamber can handle it. Simply add the `_secure_` onto
+the top level hash key and Chamber will work just as you'd expect.
 
 ```yaml
 # settings.yml
