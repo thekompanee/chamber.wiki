@@ -1,3 +1,4 @@
+1. [Release News](Release-News)
 1. [Gem Comparison](Gem-Comparison)
 1. [12-Factor Apps](12-Factor-Apps)
 1. [Installation](Installation)
@@ -28,10 +29,10 @@
 1. [Verifying Settings](Verifying-Settings)
 1. Namespaces
     1. [File-Based Namespaces](File-Based-Namespaces)
-    1. [Mix and Match](https://github.com/thekompanee/chamber/wiki/Mix-and-Match-Namespace-Styles)
+    1. [Mix and Match](Mix-and-Match-Namespace-Styles)
     1. [Custom Namespaces](Custom-Namespaces)
 1. Environment Variables
-    1. [Coercions](https://github.com/thekompanee/chamber/wiki/Environment-Variable-Coercions)
+    1. [Coercions](Environment-Variable-Coercions)
 1. Encryption
     1. [Keypair Encryption](Keypair-Encryption)
     1. [What Keys Can Do](What-Keys-Can-Do)
