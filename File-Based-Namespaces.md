@@ -8,8 +8,8 @@ auto-detect other files you might want to load.
 
 ## Example
 
-For this example we're going to assume we're loading a Rails app in
-`development` and that our hostname is `devbox`.
+For this example we're going to assume we're loading a project in `development`
+and that our hostname is `devbox`.
 
 While Chamber will _always_ load `settings.yml` if it exists, when namespaces
 are specified, it would also attempt to load:
@@ -65,8 +65,9 @@ in that order.  The settings in any later files will override settings in any
 earlier files.
 
 This file-based approach is more commonly used to keep all your production
-settings in separate files which are stored outside the repository.  However
-with Chamber that is not a use case we find useful since you can just
-[encrypt your settings]() using a [namespace key]().
+settings in separate files which are then stored outside the repository.
+However with Chamber that is not a use case we find useful since you can just
+[encrypt your settings](Encryption-Basics#encrypting-your-settings) using
+a [namespace key](Namespaced-Keys).
 
 In general, most Chamber users always use inline namespaces.

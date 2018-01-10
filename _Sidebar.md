@@ -27,9 +27,9 @@
     1. [Predicate Methods](Predicate-Methods)
 1. [Verifying Settings](Verifying-Settings)
 1. Namespaces
-    1. [File-Based Namespaces](https://github.com/thekompanee/chamber/wiki/File-Based-Namespaces)
+    1. [File-Based Namespaces](File-Based-Namespaces)
     1. [Mix and Match](https://github.com/thekompanee/chamber/wiki/Mix-and-Match-Namespace-Strategies)
-    1. [Custom Namespaces](https://github.com/thekompanee/chamber/wiki/Custom-Namespaces)
+    1. [Custom Namespaces](Custom-Namespaces)
 1. Environment Variables
     1. [Coercions](https://github.com/thekompanee/chamber/wiki/Environment-Variable-Coercions)
 1. Encryption
