@@ -113,19 +113,18 @@ configuration to make it convert the environment variable on launch.
 ### With Chamber's CLI
 
 Fortunately Chamber makes this easier.  You don't have to remember the nuances,
-all you have to do is call the service with a `--push-keys` flag.
+all you have to do is call the service with a `--keys` flag.
 
 ```sh
 # Heroku
 
-chamber heroku --push-keys
+chamber heroku push --keys
 
 # Travis
 
-chamber travis --push-keys
+chamber travis push --keys
 
 # CircleCI
 
-chamber circleci --push-keys
+chamber circleci push --keys
 ```
-
