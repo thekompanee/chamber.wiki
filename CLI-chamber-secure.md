@@ -6,4 +6,8 @@ This command differs from other tasks in that it will process all files that
 match Chamber's conventions and not just those which match the passed in
 namespaces.
 
-**Example:** `chamber secure`
+## Example
+
+```sh
+chamber secure
+```
