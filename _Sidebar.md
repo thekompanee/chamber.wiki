@@ -41,7 +41,7 @@
     1. [Re-Securing](Re-Securing)
     1. [Loading Keys from ENV](Loading-Keys-From-Environment-Variables)
 1. Integrations
-    1. [Git Commit Hook](https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook)
+    1. [Git Commit Hooks](Git-Commit-Hooks)
     1. [Heroku](https://github.com/thekompanee/chamber/wiki/Heroku)
     1. [TravisCI](https://github.com/thekompanee/chamber/wiki/TravisCI)
     1. [CircleCI](https://github.com/thekompanee/chamber/wiki/CircleCI)
