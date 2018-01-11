@@ -122,7 +122,7 @@ chamber heroku push --keys
 
 # Travis
 
-chamber travis push --keys
+chamber travis secure --keys
 
 # CircleCI
 
