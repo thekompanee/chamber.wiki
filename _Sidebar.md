@@ -44,7 +44,7 @@
     1. [Git Commit Hooks](Git-Commit-Hooks)
     1. [Heroku](Heroku)
     1. [TravisCI](TravisCI)
-    1. [CircleCI](https://github.com/thekompanee/chamber/wiki/CircleCI)
+    1. [CircleCI](CircleCI)
 1. Advanced Usage
     1. [Manually Specifying Settings Files](https://github.com/thekompanee/chamber/wiki/Manually-Specifying-Settings-Files)
     1. [Outputting Your Settings](https://github.com/thekompanee/chamber/wiki/Outputting-Your-Settings)
@@ -65,3 +65,5 @@
         1. [compare](https://github.com/thekompanee/chamber/wiki/CLI-heroku-diff)
     1. travis
         1. [secure](https://github.com/thekompanee/chamber/wiki/CLI-travis-secure)
+    1. circleci
+        1. [push](https://github.com/thekompanee/chamber/wiki/CLI-circleci-push)
