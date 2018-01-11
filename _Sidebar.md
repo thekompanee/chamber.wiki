@@ -39,7 +39,7 @@
     1. [Encrypting Nested Structures](Encrypting-Nested-Structures)
     1. [Namespaced Key Pairs](Namespaced-Key-Pairs)
     1. [Re-Securing](Re-Securing)
-    1. [Keys From Environment](https://github.com/thekompanee/chamber/wiki/Namespaced-Keys)
+    1. [Loading Keys from ENV](Loading-Keys-From-Environment-Variables)
 1. Integrations
     1. [Git Commit Hook](https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook)
     1. [Heroku](https://github.com/thekompanee/chamber/wiki/Heroku)
@@ -54,7 +54,6 @@
 1. [Command Line Reference](https://github.com/thekompanee/chamber/wiki/Command-Line-Reference)
     1. [init](https://github.com/thekompanee/chamber/wiki/CLI-init)
     1. [show](https://github.com/thekompanee/chamber/wiki/CLI-show)
-    1. [rekey](https://github.com/thekompanee/chamber/wiki/CLI-rekey)
     1. [files](https://github.com/thekompanee/chamber/wiki/CLI-files)
     1. [sign](https://github.com/thekompanee/chamber/wiki/CLI-sign)
     1. [secure](https://github.com/thekompanee/chamber/wiki/CLI-secure)
