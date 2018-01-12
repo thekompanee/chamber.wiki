@@ -10,10 +10,10 @@ you like it as much as we do.
 
 <img src="https://kompanee-public-assets.s3.amazonaws.com/readmes/chamber-ten-commandments.png" align="right" />
 
-1. Thou shalt be configurable, but [use conventions][zero-conf] so that
-   configuration isn't necessary
+1. Thou shalt be configurable, but use conventions so that configuration isn't
+   necessary
 1. Thou shalt seamlessly work [with Heroku][heroku] or other deployment
-   platforms, where custom settings must be stored in
+   platforms, where custom settings may be stored in
    [environment variables][env-vars]
 1. Thou shalt seamlessly work with [Travis CI][travis] and other cloud CI
    platforms
@@ -24,7 +24,8 @@ you like it as much as we do.
 1. Thou shalt not be bound to a single framework like Rails (it should be usable
    in other frameworks as well as [in plain Ruby projects][plain-ruby])
 1. Thou shalt have an [easy-to-use CLI][cli] for scripting
-1. xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+1. Thou shalt allow certain settings to be
+   [encrypted separately][namespace-keys] to allow levels of access.
 1. Thou shalt be [well][inch] [documented][wiki] with full test coverage
 1. Thou shalt not have to worry about [accidentally committing][commit-hook]
    secure settings
@@ -51,21 +52,21 @@ Chamber is Copyright © 2014-2018 Jeff Felchner and Mark McEahern. It is free
 software, and may be redistributed under the terms specified in the
 [LICENSE][license] file.
 
-[accessing]:     https://github.com/thekompanee/chamber/wiki/Accessing-Settings
-[basic-usage]:   https://github.com/thekompanee/chamber/wiki/Basic-Usage
-[cli]:           https://github.com/thekompanee/chamber/wiki/Command-Line-Reference
-[commit-hook]:   https://github.com/thekompanee/chamber/wiki/Git-Commit-Hook
-[comparison]:    https://github.com/thekompanee/chamber/wiki/Gem-Comparison
-[encryption]:    https://github.com/thekompanee/chamber/wiki/Encrypting-Your-Settings
-[env-vars]:      https://github.com/thekompanee/chamber/wiki/Environment-Variable-Compatibility
-[heroku]:        https://github.com/thekompanee/chamber/wiki/Heroku
-[inch]:          https://inch-ci.org/github/thekompanee/chamber
-[jeff-profile]:  https://github.com/jfelchner
-[kompanee-logo]: https://kompanee-public-assets.s3.amazonaws.com/readmes/kompanee-horizontal-black.png
-[kompanee-site]: http://www.thekompanee.com
-[license]:       https://github.com/thekompanee/chamber/blob/master/LICENSE.txt
-[mark-profile]:  https://github.com/m5rk
-[plain-ruby]:    https://github.com/thekompanee/chamber/wiki/Basic-Usage#in-a-plain-old-ruby-project
-[travis]:        https://github.com/thekompanee/chamber/wiki/TravisCI
-[wiki]:          https://github.com/thekompanee/chamber/wiki/
-[zero-conf]:     https://github.com/thekompanee/chamber/wiki/Basic-Usage#convention-over-configuration
+[accessing]:      https://github.com/thekompanee/chamber/wiki/Accessing-Settings
+[basic-usage]:    https://github.com/thekompanee/chamber/wiki/Installation
+[cli]:            https://github.com/thekompanee/chamber/wiki/CLI-Overview
+[commit-hook]:    https://github.com/thekompanee/chamber/wiki/Git-Commit-Hooks
+[comparison]:     https://github.com/thekompanee/chamber/wiki/Gem-Comparison
+[encryption]:     https://github.com/thekompanee/chamber/wiki/Encryption-Basics
+[env-vars]:       https://github.com/thekompanee/chamber/wiki/Environment-Variables
+[heroku]:         https://github.com/thekompanee/chamber/wiki/Heroku
+[inch]:           https://inch-ci.org/github/thekompanee/chamber
+[jeff-profile]:   https://github.com/jfelchner
+[kompanee-logo]:  https://kompanee-public-assets.s3.amazonaws.com/readmes/kompanee-horizontal-black.png
+[kompanee-site]:  http://www.thekompanee.com
+[license]:        https://github.com/thekompanee/chamber/blob/master/LICENSE.txt
+[mark-profile]:   https://github.com/m5rk
+[namespace-keys]: https://github.com/thekompanee/chamber/wiki/Namespaced-Key-Pairs
+[plain-ruby]:     https://github.com/thekompanee/chamber/wiki/Installation#in-a-ruby-project-or-ruby-gem
+[travis]:         https://github.com/thekompanee/chamber/wiki/TravisCI
+[wiki]:           https://github.com/thekompanee/chamber/wiki/
