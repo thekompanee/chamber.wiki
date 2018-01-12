@@ -1,12 +1,14 @@
+> **Note:** All of the hooks below are built into the excellent
+> [overcommit][overcommit_github] gem.  There was no reason to re-invent the
+> wheel here.  The folks over at Brigade do an amazing job and stay on top of
+> issues, pull requests and other support problems.
+
 ## Chamber Security Pre-Commit Hook
 
 When working with settings security, if a secure setting is ever accidentally
 committed to the repository, it's no longer secure.  And when making commits,
 it's a definite possibility that a developer may forget that they should have
 secured a setting, only to type `git push` before they do.
-
-In order to keep this from happening, we've built official Chamber support into
-the _excellent_ [overcommit][overcommit_github] gem.
 
 You can enable it by creating an `.overcommit.yml` file and adding:
 
@@ -24,9 +26,6 @@ abort.
 When working with [settings verification](Verifying-Settings), it's important to
 remember to let the Approver know that settings have changed and that the
 current file signature will no longer match.
-
-In order to help remind the developer of this, we've added an official Chamber
-verification pre-commit hook to [overcommit][overcommit_github].
 
 You can enable it by creating an `.overcommit.yml` file and adding:
 

@@ -64,6 +64,10 @@ Chamber will load:
 in that order.  The settings in any later files will override settings in any
 earlier files.
 
+> **Note:** One of the biggest advantages to this approach is that it allows you
+> to easily gitignore settings for an entire namespace (eg
+> `settings/*-production.yml`)
+
 This file-based approach is more commonly used to keep all your production
 settings in separate files which are then stored outside the repository.
 However with Chamber that is not a use case we find useful since you can just
