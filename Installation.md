@@ -66,9 +66,9 @@ You do not have to do anything.  Chamber's Rails plugin will:
 * auto-configure itself to point to the `config` directory (therefore it
   would load `<app_base_dir>/config/settings.yml`, etc).
 * use the value of `RAILS_ENV` and/or `Rails.env` to
-  [load settings scoped for that environment](What-Are-Namespaces%3F)
+  [load settings scoped for that environment](Namespace-Basics)
 * determine the hostname of the system it's running on and
-  [load settings scoped to that hostname](What-Are-Namespaces%3F)
+  [load settings scoped to that hostname](Namespace-Basics#why-namespaces)
 
 ### In a Rails Engine
 
@@ -89,4 +89,4 @@ and Chamber will do the right thing.
 
 \# TODO
 
-[chamber-init]: https://github.com/thekompanee/chamber/wiki/CLI-init
+[chamber-init]: https://github.com/thekompanee/chamber/wiki/CLI-chamber-init
