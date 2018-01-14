@@ -104,7 +104,7 @@ register Chamber::Integrations::Sinatra
 The full `app.rb` example might look something like
 [this][full-sinatra-example].
 
-### In a Hamani Project
+### In a Hanami Project
 
 \# TODO
 
