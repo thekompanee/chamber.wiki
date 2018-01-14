@@ -115,7 +115,7 @@ Any time a commit is made which changes settings, a Chamber hook built into
 that your settings need to be approved.  Just make sure you have:
 
 ```yaml
-ChamberSignatureVerification:
+ChamberVerification:
   enabled: true
 ```
 
