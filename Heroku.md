@@ -41,4 +41,5 @@ And all of your settings will be converted to environment variable versions
 and set on your Heroku app.
 
 > **Note:** There are more commands available to help you work with Heroku than
-> just `push`. For the full set, see [the Chamber CLI Reference](CLI-heroku).
+> just `push`. For the full set, see
+> [the Chamber CLI Reference for Heroku](CLI-chamber-heroku).

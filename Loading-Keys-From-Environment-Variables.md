@@ -18,7 +18,7 @@ if it does, it will use its contents to decrypt your settings.
 ## Getting Started
 
 > **Note:** Full information on the CLI commands listed here are available in
-> the [CLI reference](Command-Line-Reference) and in the integration sections
+> the [CLI reference](CLI-Overview) and in the integration sections
 > listed above.
 
 In all of our other examples in this guide, we've assumed that we're running

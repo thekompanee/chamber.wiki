@@ -44,6 +44,6 @@ which contains a single (encrypted with your Travis key) environment variable.
 > entries under 'env.global' in your `.travis.yml` file.
 
 > **Note:** For the full set of options, see
-> [the Chamber CLI Reference](CLI-travis-secure).
+> [the Chamber CLI Reference](CLI-chamber-travis-secure).
 
 [travis_gem]: https://rubygems.org/gems/travis

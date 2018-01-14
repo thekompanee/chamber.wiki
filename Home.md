@@ -53,7 +53,7 @@ software, and may be redistributed under the terms specified in the
 [LICENSE][license] file.
 
 [accessing]:      https://github.com/thekompanee/chamber/wiki/Accessing-Settings
-[basic-usage]:    https://github.com/thekompanee/chamber/wiki/Installation
+[basic-usage]:    https://github.com/thekompanee/chamber/wiki/Basic-Usage
 [cli]:            https://github.com/thekompanee/chamber/wiki/CLI-Overview
 [commit-hook]:    https://github.com/thekompanee/chamber/wiki/Git-Commit-Hooks
 [comparison]:     https://github.com/thekompanee/chamber/wiki/Gem-Comparison

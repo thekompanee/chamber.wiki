@@ -17,7 +17,7 @@
     1. [In a Sinatra Project](Installation#in-a-sinatra-project)
     1. [In a Padrino Project](Installation#in-a-padrino-project)
     1. [In a Hamani Project](Installation#in-a-hamani-project)
-1. Basics
+1. [Basics](Basic-Usage)
     1. [File Layout](File-Layout)
     1. [Defining Settings](Defining-Settings)
     1. [Accessing Settings](Accessing-Settings)

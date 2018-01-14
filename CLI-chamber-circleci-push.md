@@ -8,4 +8,4 @@ chamber heroku push --namespaces="production" --app="my-heroku-app"
 ```
 
 > **Note:** To see exactly how Chamber sees your settings as environment
-> variables, see the [`chamber show`](#CLI-chamber-show) command above.
+> variables, see the [`chamber show`](CLI-chamber-show) command above.

@@ -1,3 +1,5 @@
+> **_Note:_** The entirety of the Wiki will use object notation for consistency.
+
 ## Just Getting Started?
 
 No problem.  Chamber gives you an object to access your settings.  You can start
@@ -66,10 +68,10 @@ UsernameFinder.username(:smtp)
 
 ### Secure Settings
 
-We'll talk about this more when we discuss [securing your
-settings](Encryption-Basics#accessing) but just a heads up that if you have
-a setting that contains a `_secure_` prefix, that prefix is omitted when you
-access it.
+We'll talk about this more when we discuss
+[encrypting your settings](Encryption-Basics#encrypting-your-settings) but just
+a heads up that if you have a setting that contains a `_secure_` prefix, that
+prefix is omitted when you access it.
 
 ```yaml
 # settings.yml
@@ -83,5 +85,3 @@ smtp:
 Chamber.env.smtp.password
 # => 'my_password'
 ```
-
-> **_Note:_** The entirety of the Wiki will use object notation for consistency.

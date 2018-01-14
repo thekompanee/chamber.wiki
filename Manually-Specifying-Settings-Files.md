@@ -1,4 +1,4 @@
-Using [convention over configuration](Basic-Usage#convention-over-configuration), Chamber handles the 90% case by default,
+Using convention over configuration, Chamber handles the 90% case by default,
 however there may be times at which you would like to explicitly specify which
 settings files are loaded.  In these cases, Chamber has you covered:
 
