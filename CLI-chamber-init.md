@@ -2,7 +2,7 @@
 everything that Chamber needs in order to run properly.  This includes:
 
 * Creating a [public/protected/private keypair](Keypair-Encryption)
-* Setting the proper permissions on the the newly created keypair
+* Setting the proper permissions on the newly created keypair
 * Adding the private key to the project's `.gitignore` file
 * Creating a template `settings.yml` file
 
@@ -22,4 +22,17 @@ local machine whose hostname is `quakeroats`.
 
 ```sh
 chamber init --namespaces="production quakeroats"
+```
+
+## Example: Signature Verification
+
+If you want to create the special keys used for
+[signature verification](Verifying-Settings) you'll need to pass the
+`--signature` flag.
+
+If other options are passed, those keys will be generated _in addition_ to the
+signature keys.
+
+```sh
+chamber init --signature --namespaces="production"
 ```
