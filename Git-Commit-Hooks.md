@@ -48,4 +48,36 @@ ChamberVerification:
   approver_email: "jeff@example.com"
 ```
 
+## Chamber Compare Pre-Commit Hook
+
+One of the pain points that can arise from adding settings to your application
+is if you've set a new (required) item in `development` and `test`, so it works
+locally and the tests pass, but you've forgotten to set it in `production` (no,
+having a `staging` environment doesn't fully alleviate this issue).
+
+Then, you deploy your app only to have it blow up, which sets your customers out
+with pitchforks for your head.
+
+Fortunately Chamber provides an easy solution.  Whenever you commit settings
+files, Chamber can automatically verify the settings of multiple different
+namespace sets to ensure that they're all consistent.
+
+For example, it can take `development`, `test` and `production` and verify that
+all the keys that exist in one, exist in the other two.  If that isn't the case,
+the hook will fail and the commit will abort.
+
+You can enable it by creating an `.overcommit.yml` file and adding:
+
+```yaml
+ChamberCompare:
+  enabled: true
+```
+
+This hook has a couple of different additional options:
+
+| Name         | Description                                                                                                                                                                                             | Example                                       |
+| ---          | ---                                                                                                                                                                                                     | ---                                           |
+| `namespaces` | This is an array of arrays of namespaces to compare to each other. Typically each inner array will only have one item (the environment) but if you wanted to do a more intensive comparison, you could. | `[['development'], ['test'], ['production']]` |
+| `exclusions` | If any of these items are missing from one or more environments, it'll be ignored                                                                                                                       | `['SMTP_DELIVERY_METHOD']`                    |
+
 [overcommit_github]: https://github.com/brigade/overcommit
