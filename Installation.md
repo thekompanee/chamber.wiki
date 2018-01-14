@@ -89,4 +89,8 @@ and Chamber will do the right thing.
 
 \# TODO
 
+--------------------------------------------------------------------------------
+
+**Next Step:** [Basic Usage](Basic-Usage)
+
 [chamber-init]: https://github.com/thekompanee/chamber/wiki/CLI-chamber-init

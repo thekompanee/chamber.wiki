@@ -85,3 +85,11 @@ smtp:
 Chamber.env.smtp.password
 # => 'my_password'
 ```
+
+--------------------------------------------------------------------------------
+
+**Next Step:** [Namespace Basics](Namespace-Basics)
+
+**Learn More:**
+
+* [Predicate Methods](Predicate-Methods)

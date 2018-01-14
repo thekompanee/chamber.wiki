@@ -97,3 +97,7 @@ This also works for Hash notation:
 Chamber.env[:my_secure_key_name]
 # => 'my secure value'
 ```
+
+--------------------------------------------------------------------------------
+
+**Next Step:** [Environment Variables](Environment-Variables)

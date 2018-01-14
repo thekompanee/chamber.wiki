@@ -97,3 +97,16 @@ teamwork! :heart:
 > _after_ environment-based namespaces.  So Chamber would first set
 > `stripe.api_key` to `test_key` and then override it with the host-based value
 > of `live_key`.
+
+--------------------------------------------------------------------------------
+
+**Next Step:** [Encryption Basics](Encryption-Basics)
+
+**Learn More:**
+
+* [Keypair Encryption](Keypair-Encryption)
+* [What Can Keys Do](What-Keys-Can-Do)
+* [Encrypting Nested Structures](Encrypting-Nested-Structures)
+* [Namespaced Key Pairs](Namespaced-Key-Pairs)
+* [Loading Keys from the Environment](Loading-Keys-From-Environment-Variables)
+* [Specifying Multiple Namespaces](Specifying-Multiple-Namespaces)

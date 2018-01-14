@@ -109,3 +109,7 @@ syntax highlight properly.
 You'll notice in the above example that some of the files have things like
 `production` and `test` and `myhostname` in them.  What are these weird-looking
 filenames?  You can find a full description [here](File-Based-Namespaces).
+
+--------------------------------------------------------------------------------
+
+**Next Step:** [Defining Settings](Defining-Settings)

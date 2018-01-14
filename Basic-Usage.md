@@ -47,3 +47,7 @@ you:
 Chamber.env.smtp_password
 # => 'my_password'
 ```
+
+--------------------------------------------------------------------------------
+
+**Next Step:** [File Layout](File-Layout)
