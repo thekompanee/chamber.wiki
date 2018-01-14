@@ -35,8 +35,8 @@ chamber init --namespaces="production"
 This will generate some new files that should be very familiar to you:
 
 * `.chamber.production.pem`
-* `.chamber.production.pem.enc`
-* `.chamber.production.pem.pass`
+* `.chamber.production.enc`
+* `.chamber.production.enc.pass`
 * `.chamber.production.pub.pem`
 
 All of these files follow the same conventions that you learned in

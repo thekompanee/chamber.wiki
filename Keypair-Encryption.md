@@ -8,10 +8,11 @@ decryption using a single piece of information.
 
 We'll talk about this in the context of Chamber to keep things grounded.
 
-When you `chamber init` in your project, you will be provided with three files.
+When you `chamber init` in your project, you will be provided with four files.
 
 * `chamber.pem`
-* `chamber.pem.enc`
+* `chamber.enc`
+* `chamber.enc.pass`
 * `chamber.pub.pem`
 
 > **Note:** The `.pem` extension is irrelevent for this discussion, but just think about it
@@ -78,9 +79,9 @@ can't be used unless the user also has the passphrase.
 
 When you `chamber init`, Chamber will not only give you the public and private
 keys, it will also create an encrypted version of the private key
-(`.chamber.pem.enc`).  Once the initialization is done, it will print the
-passphrase for the encrypted private key to the screen, as well as put it in
-a file (`.chamber.pem.pass`) alongside the keys.
+(`.chamber.enc`).  Once the initialization is done, it will print the passphrase
+for the encrypted private key to the screen, as well as put it in a file
+(`.chamber.enc.pass`) alongside the keys.
 
 At this point, you may be asking.
 

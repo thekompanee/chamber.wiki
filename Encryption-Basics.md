@@ -22,8 +22,8 @@ makes working with secure settings almost an afterthought.
 | Filename           | Committable? | Description                                                                                                                                                                                                 |
 | ---                | :---:        | ---                                                                                                                                                                                                         |
 | `chamber.pem`      | No           | This is your [private key](Keypair-Encryption#the-private-key). Only people/services you trust _and_ who need to run the app should have it. But **don't** send this file, send the encrypted version.      |
-| `chamber.pem.enc`  | No           | This is your [encrypted private key](Keypair-Encryption#the-encrypted-private-key).  This is what you [send to people](Keypair-Encryption#encrypted-private-key-transfer-methods) who need the private key. |
-| `chamber.pem.pass` | No           | This is the passphrase that was generated for you which will decrypt `.chamber.pem.enc`.  This should be read out (either in person or over the phone) to someone who has received the encrypted key.       |
+| `chamber.enc`      | No           | This is your [encrypted private key](Keypair-Encryption#the-encrypted-private-key).  This is what you [send to people](Keypair-Encryption#encrypted-private-key-transfer-methods) who need the private key. |
+| `chamber.enc.pass` | No           | This is the passphrase that was generated for you which will decrypt `.chamber.enc`.  This should be read out (either in person or over the phone) to someone who has received the encrypted key.       |
 | `chamber.pub.pem`  | Yes          | This is the [public key](Keypair-Encryption#the-public-key) which can be used for [encryption](#encrypting-your-settings) and [verifying approved settings](Verifying-Settings).                            |
 
 For more in-depth information on Chamber and how it encrypts your settings,

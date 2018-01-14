@@ -24,8 +24,8 @@ chamber init --signature
 This will generate files similar to what you've already seen before:
 
 * `.chamber.signature.pem`
-* `.chamber.signature.pem.enc`
-* `.chamber.signature.pem.pass`
+* `.chamber.signature.enc`
+* `.chamber.signature.enc.pass`
 * `.chamber.signature.pub.pem`
 
 As always, the `.pub.pem` file gets checked in and the `.pass` file contains the
