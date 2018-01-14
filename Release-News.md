@@ -1,7 +1,12 @@
 Starting with `2.11.0` I'll be adding human-readable release notes in addition
 to the `CHANGELOG`.
 
-## 2.11.0
+## 2.12.0 - January 14th, 2018
+
+* Added official [Sinatra and Padrino](Installation#in-a-sinatra-project)
+  integrations.
+
+## 2.11.0 - January 12th, 2018
 
 * [Namespaced Key Pairs](Namespaced-Key-Pairs) were added which allow users to
   specify more than one level of access to their settings.

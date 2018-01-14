@@ -79,11 +79,30 @@ and Chamber will do the right thing.
 
 ### In a Sinatra Project
 
-\# TODO
+Just add the following to your `app.rb` and Chamber will handle the rest.
+
+```ruby
+require 'chamber/integrations/sinatra'
+
+set :root, File.dirname(__FILE__)
+register Chamber::Integrations::Sinatra
+```
+
+The full `app.rb` example might look something like
+[this][full-sinatra-example].
 
 ### In a Padrino Project
 
-\# TODO
+Just add the following to your `app.rb` and Chamber will handle the rest.
+
+```ruby
+require 'chamber/integrations/sinatra'
+
+register Chamber::Integrations::Sinatra
+```
+
+The full `app.rb` example might look something like
+[this][full-sinatra-example].
 
 ### In a Hamani Project
 
@@ -93,4 +112,5 @@ and Chamber will do the right thing.
 
 **Next Step:** [Basic Usage](Basic-Usage)
 
-[chamber-init]: https://github.com/thekompanee/chamber/wiki/CLI-chamber-init
+[chamber-init]:         https://github.com/thekompanee/chamber/wiki/CLI-chamber-init
+[full-sinatra-example]: https://gist.github.com/jfelchner/3f0f64bb5ded25eb5a992d763a6e3e0c#file-sinatra_app-rb
