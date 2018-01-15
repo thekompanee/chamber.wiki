@@ -5,6 +5,10 @@ to the `CHANGELOG`.
 
 * Added official [Sinatra and Padrino](Installation#in-a-sinatra-project)
   integrations.
+* Added [`chamber sign`](CLI-chamber-sign) to allow users to sign their
+  application settings with a special key and allow any developer to verify
+  those settings without the special key.  Full documentation is
+  [here](Verifying-Settings).
 
 ## 2.11.0 - January 12th, 2018
 
