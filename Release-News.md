@@ -1,7 +1,11 @@
 Starting with `2.11.0` I'll be adding human-readable release notes in addition
 to the `CHANGELOG`.
 
-## 2.12.0 - January 14th, 2018
+## 2.12.1 - January 15th, 2018
+
+* Relax Thor's dependency requirement - @jrmhaig - [#55](https://github.com/thekompanee/chamber/pull/55)
+
+## 2.12.0 - January 15th, 2018
 
 * Added official [Sinatra and Padrino](Installation#in-a-sinatra-project)
   integrations.
@@ -9,6 +13,8 @@ to the `CHANGELOG`.
   application settings with a special key and allow any developer to verify
   those settings without the special key.  Full documentation is
   [here](Verifying-Settings).
+* Added ability to parse ISO8601 formatted environment variables and have
+  them be converted into Ruby `Time` objects. See [Coercions](Coercions).
 
 ## 2.11.0 - January 12th, 2018
 
