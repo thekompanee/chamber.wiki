@@ -1,11 +1,11 @@
 Starting with `2.11.0` I'll be adding human-readable release notes in addition
 to the `CHANGELOG`.
 
-## 2.12.3 - January 15th, 2018
+## 2.12.3 - January 27th, 2018
 
 * Add better error messages when environment variables are unable to be converted to the type specified in the YAML file. - [#57](https://github.com/thekompanee/chamber/issues/57)
 
-## 2.12.2 - January 15th, 2018
+## 2.12.2 - January 24th, 2018
 
 * Internal bugfix involving how options were passed in from the CLI that could cause them to not be respected.
 
