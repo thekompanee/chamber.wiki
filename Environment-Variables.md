@@ -88,3 +88,9 @@ environment variables for you.  Specifically in the case of Redis, it will set
 As long as Chamber is either using `Chamber.env.redis.url` or
 `Chamber.env.redis_url` to access the value, you can rest assured that if the
 addon ever changes the Redis URL, your app will still continue to work.
+
+--------------------------------------------------------------------------------
+
+**Learn More:**
+
+* [Environment Variable Coercisons](Environment-Variable-Coercions)

@@ -104,9 +104,4 @@ teamwork! :heart:
 
 **Learn More:**
 
-* [Keypair Encryption](Keypair-Encryption)
-* [What Can Keys Do](What-Keys-Can-Do)
-* [Encrypting Nested Structures](Encrypting-Nested-Structures)
-* [Namespaced Key Pairs](Namespaced-Key-Pairs)
-* [Loading Keys from the Environment](Loading-Keys-From-Environment-Variables)
 * [Specifying Multiple Namespaces](Specifying-Multiple-Namespaces)
