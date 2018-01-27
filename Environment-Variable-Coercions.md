@@ -119,13 +119,14 @@ works just fine.  Let's look at the steps we missed from the previous example
 Chamber will coerce most of the types you care about from environment variable
 strings.  These include:
 
-| Type      | Details                                                                   |
-| ---       | ---                                                                       |
-| `Integer` |                                                                           |
-| `Float`   |                                                                           |
-| `Array`   | As long as it's a valid YAML array string                                 |
-| `Time`    | As long as it's in full ISO8601 format                                    |
-| `Boolean` | Values of `yes`, `no`, `on`, `off`, `true`, `false`, `t`, `f`, `1` or `0` |
+| Type       | Details                                                                   |
+| ---        | ---                                                                       |
+| `Integer`  |                                                                           |
+| `Float`    |                                                                           |
+| `Array`    | As long as it's a valid YAML array string                                 |
+| `Time`     | As long as it's in full ISO8601 format                                    |
+| `Boolean`  | Values of `yes`, `no`, `on`, `off`, `true`, `false`, `t`, `f`, `1` or `0` |
+| `NilClass` | Values of `___nil___` or `___null___` will be treated as literal `nil`    |
 
 If any of the conversions error out, or return a type that is not what was
 expected, an error will be thrown.
