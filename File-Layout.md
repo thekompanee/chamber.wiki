@@ -33,8 +33,8 @@ nameing and layout options:
 |    |-- smtp
 |         |
 |         |-- servers.yml
-|         |-- servers.myhostname.yml
-|         |-- servers.production.yml
+|         |-- servers-myhostname.yml
+|         |-- servers-production.yml
 |
 |-- http
 |    |
