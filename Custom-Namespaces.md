@@ -37,13 +37,18 @@ friday:
 Then, in our app, we would load our Chamber settings like so:
 
 ```ruby
-Chamber.load(basepath:   ::Rails.root.join('config'),
-              namespaces: {
-                environment: -> { ::Rails.env },
-                hostname:    -> { Socket.gethostname },
-                prank:       -> { ::Rails.env.development? ? Time.now.strftime('%A').downcase : nil }
-              }
-            )
+module MyRailsApp
+  class Application < Rails::Application
+    initializer 'myapp.chamber', after: 'chamber.load', before: :load_environment_config do
+      Chamber.load basepath: ::Rails.root.join('config'),
+                   namespaces: {
+                     environment: -> { ::Rails.env },
+                     hostname:    -> { ::Socket.gethostname },
+                     prank:       -> { ::Rails.env.development? ? Time.now.strftime('%A').downcase : nil }
+                   }
+    end
+  end
+end
 ```
 
 and our prank namespace would always be loaded after everything else and
