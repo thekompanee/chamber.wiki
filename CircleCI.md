@@ -58,6 +58,6 @@ and set on your CircleCI app.
 
 > **Note:** There are more commands available to help you work with CircleCI than
 > just `push`. For the full set, see [the Chamber CLI
-> Reference](CLI-chamber-circleci-push).
+> Reference](CLI-chamber-circleci).
 
 [circleci_api_token_screen]: https://circleci.com/account/api
