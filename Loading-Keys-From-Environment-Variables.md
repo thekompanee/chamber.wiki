@@ -118,13 +118,13 @@ all you have to do is call the service with a `--keys` flag.
 ```sh
 # Heroku
 
-chamber heroku push --keys
+chamber heroku push --only-keys
 
 # Travis
 
-chamber travis secure --keys
+chamber travis secure --only-keys
 
 # CircleCI
 
-chamber circleci push --keys
+chamber circleci push --only-keys
 ```
