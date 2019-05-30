@@ -20,7 +20,7 @@ have to think about it again.
 To make this happen, run the following command:
 
 ```sh
-chamber circleci push --keys --api-token="1234567890"
+chamber circleci push --keys --username='myghuser' --project='myreponame' --api-token="1234567890"
 ```
 
 Once that's complete, you'll need to add a `run` task to your CircleCI
@@ -50,7 +50,7 @@ To update CircleCI with all the proper environment variables so that your app
 works as expected, run the following from the root of your app:
 
 ```sh
-chamber circleci push --api-token="1234567890"
+chamber circleci push --username='myghuser' --project='myreponame' --api-token="1234567890"
 ```
 
 And all of your settings will be converted to environment variable versions
