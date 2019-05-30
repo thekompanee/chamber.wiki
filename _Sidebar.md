@@ -73,7 +73,7 @@
         1. [compare](CLI-chamber-heroku-compare)
     1. travis
         1. [secure](CLI-chamber-travis-secure)
-    1. circleci
+    1. [circleci](CLI-chamber-circleci)
         1. [clear](CLI-chamber-circleci-clear)
         1. [push](CLI-chamber-circleci-push)
         1. [pull](CLI-chamber-circleci-pull)
