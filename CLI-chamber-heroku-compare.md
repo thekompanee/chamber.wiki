@@ -6,5 +6,5 @@ knowing what changes may be made if
 ## Example
 
 ```sh
-chamber heroku diff --namespaces="production" --app="my-heroku-app"
+chamber heroku compare --namespaces="production" --app="my-heroku-app"
 ```
