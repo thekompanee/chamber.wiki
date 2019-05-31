@@ -1,6 +1,16 @@
 Starting with `2.11.0` I'll be adding human-readable release notes in addition
 to the `CHANGELOG`.
 
+## 2.13.0 - May 30th, 2019
+
+* [Add CircleCI Integration](https://github.com/thekompanee/chamber/wiki/CLI-chamber-circleci)
+
+## 2.12.4 - May 29th, 2019
+
+* Change .gitignore lookup to recurse directories in case Chamber is not being invoked from the root of the project - [#64](https://github.com/thekompanee/chamber/pull/64)
+* Ignore dots and dashes in the hostname when detecting the keyfiles associated with those namespaces - [#56](https://github.com/thekompanee/chamber/pull/56)
+* Fix namespaces not being resolved correctly when dealing with namespaced keys - [#58](https://github.com/thekompanee/chamber/issues/58)
+
 ## 2.12.3 - January 27th, 2018
 
 * Add better error messages when environment variables are unable to be converted to the type specified in the YAML file. - [#57](https://github.com/thekompanee/chamber/issues/57)
