@@ -3,7 +3,8 @@ to the `CHANGELOG`.
 
 ## 2.13.0 - May 30th, 2019
 
-* [Add CircleCI Integration](https://github.com/thekompanee/chamber/wiki/CLI-chamber-circleci)
+* [Add CircleCI integration](https://github.com/thekompanee/chamber/wiki/CLI-chamber-circleci)
+* [Add ability to push private keys to Heroku.](https://github.com/thekompanee/chamber/wiki/Heroku#option-1-push-your-private-key) 
 
 ## 2.12.4 - May 29th, 2019
 
