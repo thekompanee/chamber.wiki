@@ -1,11 +1,13 @@
-This command will take your current settings and encrypt them with your Travis
-encryption key.
+This command will take your current settings and push them to CircleCI as
+environment variables that Chamber will be able to understand.
+
+For more information on pushing to CircleCI, see the [CircleCI Integration](CircleCI) page.
 
 ## Example
 
 ```sh
-chamber heroku push --namespaces="production" --app="my-heroku-app"
+chamber circleci push --keys --username='myghuser' --project='myreponame' --api-token="1234567890"
 ```
 
 > **Note:** To see exactly how Chamber sees your settings as environment
-> variables, see the [`chamber show`](CLI-chamber-show) command above.
+> variables, see the [`chamber show`](CLI-chamber-show) command.
