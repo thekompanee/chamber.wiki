@@ -1,7 +1,7 @@
 As we described [previously](Heroku), working with Heroku environment variables
 is tedious at best.  Chamber gives you a few ways to help with that.
 
-Don't forget to run `chamber heroku --help` for contextual information.
+> *Note:* Don't forget that you can run `chamber heroku --help` for contextual information.
 
 ## Subcommands
 
