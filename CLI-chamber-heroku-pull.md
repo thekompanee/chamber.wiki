@@ -1,7 +1,7 @@
 Will display the list of environment variables that you have set on your
 Heroku instance.
 
-This is similar to just executing `heroku config --shell` except that you can
+This is similar to just executing `heroku config --json` except that you can
 specify the following option:
 
 | Option             | Description                                                                                                                                                                                                                                                                |
