@@ -1,6 +1,8 @@
 As we described [previously](CircleCI), working with CircleCI environment variables
 is tedious at best.  Chamber gives you a few ways to help with that.
 
+Don't forget to run `chamber circleci --help` for contextual information.
+
 ## Subcommands
 
 | Command                                   | Description                                                                                                                                                    |
@@ -12,6 +14,9 @@ is tedious at best.  Chamber gives you a few ways to help with that.
 
 ## CircleCI Common Options
 
-| Option  | Alt       | Description                                                                                                                                |
-| ---     | ---       | ---                                                                                                                                        |
-| `--app` | (or `-a`) | CircleCI application name for which you would like to affect its environment variables.<br/><br/>**Example:** `--app=my-circleci-app-name` |
+| Option        | Alt       | Description                                                                                         |
+| ---           | ---       | ---                                                                                                 |
+| `--api-token` | (or `-t`) | The API token to access your CircleCI project.<br/><br/>**Example:** `--api-token=123456`           |
+| `--project`   | (or `-p`) | The project name in your VCS (eg Github).<br/><br/>**Example:** `--project=myghreponame`            |
+| `--username`  | (or `-u`) | The user/organization name in your VCS (eg Github).<br/><br/>**Example:** `--username=myghusername` |
+| `--vcs-type`  | (or `-v`) | The type of VCS your project is using.<br/><br/>**Example:** `--vcs-type=github`                    |
