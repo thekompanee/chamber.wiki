@@ -2,7 +2,7 @@ All of the official plugins automatically load the environment and the hostname
 as a namespace, but what about if you wanted your own?
 
 Let's say that we had a setting that we _only_ wanted to apply on Fridays.  Why?
-I have idea, but it would be an _amazing_ prank.
+I have no idea, but it would be an _amazing_ prank.
 
 The setting we want to change is the port of the development server.  On any
 given day it's `5000` but on Fridays we're going to make it `6000`.
