@@ -1,6 +1,29 @@
 Starting with `2.11.0` I'll be adding human-readable release notes in addition
 to the `CHANGELOG`.
 
+## 3.0.0-rc1 - December 30th, 2020
+
+See [Chamber 3.0 Upgrade Notes](Upgrading-To-Chamber-3.0) for a lengthy
+discussion.
+
+* Remove Hashie As A Dependency
+* Remove Ability To Access Settings Via Object Notation
+* Remove Ability To Use Predicate Syntax (eg `Chamber.env.key_name?`)
+* Remove Ability To Use Symbolized Keys With Bracket Syntax (eg `Chamber.env[:key_name]`)
+* Added [dig!](https://github.com/thekompanee/chamber/wiki/Dig) As A Replacement For Most Removed Syntax Cases
+
+## 2.14.1 - December 30th, 2020
+
+* Added [dig!](https://github.com/thekompanee/chamber/wiki/Dig) As A Replacement For Syntax That Will Be Removed In 3.0
+* Added Deprecation Warnings For Syntax That Will Be Removed In 3.0
+
+## 2.14.0 - December 29th, 2020
+
+* [Add Ability To Specify The Name Used For Configuration Signatures]()
+* Require Ruby 2.1+
+* Updates For Ruby 3.0 Compatibility
+* Allow `thor` Versions > 1.0
+
 ## 2.13.0 - May 30th, 2019
 
 * [Add CircleCI integration](https://github.com/thekompanee/chamber/wiki/CLI-chamber-circleci)

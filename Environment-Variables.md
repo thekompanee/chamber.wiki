@@ -48,7 +48,7 @@ export HTTP_URL_COMPONENTS_PORT="8443"
 Then when we load Chamber and try to get the value:
 
 ```ruby
-Chamber.env.http.url_components.port
+Chamber.dig!('http', 'url_components', 'port')
 # => '8443'
 ```
 
@@ -85,9 +85,9 @@ When you install Heroku addons (such as Heroku Redis), it will automatically set
 environment variables for you.  Specifically in the case of Redis, it will set
 `REDIS_URL`.
 
-As long as Chamber is either using `Chamber.env.redis.url` or
-`Chamber.env.redis_url` to access the value, you can rest assured that if the
-addon ever changes the Redis URL, your app will still continue to work.
+As long as Chamber is either using `Chamber.dig!('redis', 'url')` or
+`Chamber.dig!('redis_url')` to access the value, you can rest assured that if
+the addon ever changes the Redis URL, your app will still continue to work.
 
 --------------------------------------------------------------------------------
 

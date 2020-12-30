@@ -51,7 +51,7 @@ settings.
 So the above example turns into:
 
 ```ruby
-if Chamber.env.my_feature.enabled?
+if Chamber.dig!('my_feature', 'enabled')
   # My feature stuff
 end
 ```
@@ -515,7 +515,7 @@ do is reference the key (without the `_secure_` prefix) and it'll decrypt it for
 you automatically.
 
 ```ruby
-Chamber.env.smtp.username
+Chamber.dig!('smtp.username')
 # => "my_prod_username"
 ```
 

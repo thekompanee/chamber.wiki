@@ -87,14 +87,14 @@ _secure_my_secure_key_name: 8239f293r9283r9823r92hf9823hf9uehfksdhviwuehf923uhre
 Then you would access it like so:
 
 ```ruby
-Chamber.env.my_secure_key_name
+Chamber.dig!('my_secure_key_name')
 # => 'my secure value'
 ```
 
 This also works for Hash notation:
 
 ```ruby
-Chamber.env[:my_secure_key_name]
+Chamber['my_secure_key_name']
 # => 'my secure value'
 ```
 

@@ -24,6 +24,6 @@ _secure_smtp: 8239f293r9283r9823r92hf9823hf9uehfksdhviwuehf923uhrehf9238
 However you could still access it as:
 
 ```ruby
-Chamber.env.smtp.username
+Chamber.dig!('smtp', 'username')
 # => 'my_username'
 ```

@@ -3,7 +3,7 @@
 ## Just Getting Started?
 
 No problem.  Chamber gives you an object to access your settings.  You can start
-with `Chamber.env`.
+with `Chamber.dig!`.
 
 ### Flat
 
@@ -17,7 +17,7 @@ smtp_password: 'my_password'
 ```
 
 ```ruby
-Chamber.env.smtp_username
+Chamber.dig!('smtp_username')
 # => 'my_username'
 ```
 
@@ -34,7 +34,7 @@ smtp:
 ```
 
 ```ruby
-Chamber.env.smtp.username
+Chamber.dig!('smtp', 'username')
 # => 'my_username'
 ```
 
@@ -82,7 +82,7 @@ smtp:
 ```
 
 ```ruby
-Chamber.env.smtp.password
+Chamber.dig!('smtp', 'password')
 # => 'my_password'
 ```
 
@@ -92,4 +92,4 @@ Chamber.env.smtp.password
 
 **Learn More:**
 
-* [Predicate Methods](Predicate-Methods)
+* [Dig](Dig)

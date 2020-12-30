@@ -20,7 +20,7 @@ smtp_headers:
   X-MYAPP-STUFF: 'Other Stuff'
 ```
 
-Then you can access these via `Chamber.env` as discussed in the next section
+Then you can access these via `Chamber.dig!` as discussed in the next section
 [Accessing Flat Settings](Accessing-Settings#flat).
 
 At this point you can follow the instructions in
@@ -55,7 +55,7 @@ smtp:
 
 Now you've not only made it more readable, but you've removed the duplication.
 
-Then you can access these via `Chamber.env` as discussed in the next section
+Then you can access these via `Chamber.dig!` as discussed in the next section
 [Accessing Nested Settings](Accessing-Settings#nested).
 
 ## Inline Namespaces
@@ -115,14 +115,14 @@ production:
 Now if you load your app with the `development` namespace, you'd get:
 
 ```ruby
-Chamber.env.smtp.username
+Chamber.dig!('smtp', 'username')
 # => "my_dev_user"
 ```
 
 And if you load your app with the `production` namespace, you'd get:
 
 ```ruby
-Chamber.env.smtp.username
+Chamber.dig!('smtp', 'username')
 # => "my_user"
 ```
 
@@ -131,7 +131,7 @@ Chamber.env.smtp.username
 However, there's one slight issue.  Try executing:
 
 ```ruby
-Chamber.env.redis.url
+Chamber.dig!('redis', 'url')
 ```
 
 You'll get an error.  This is because, even though `redis` is in the YAML file,

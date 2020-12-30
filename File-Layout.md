@@ -67,7 +67,7 @@ stripe:
 ```
 
 And Chamber doesn't care.  It'll happily serve up `mykey` if you ask it for
-`Chamber.env.stripe.api_key`.
+`Chamber.dig!('stripe', 'api_key')`.
 
 This makes Chamber extremely flexible.  You can lay your files out however works
 best for your project.  Now, granted, the above example seems kind of dumb, but
@@ -86,9 +86,9 @@ database:
 
 You could access these as you'd expect:
 
-* `Chamber.env.redis.url`
-* `Chamber.env.smtp.url`
-* `Chamber.env.database.url`
+* `Chamber.dig!('redis', 'url')`
+* `Chamber.dig!('smtp', 'url')`
+* `Chamber.dig!('database', 'url')`
 
 Now this starts to make a bit more sense.  Do I do this?  No.  But everyone
 thinks differently and if this organization makes more sense for you, Chamber

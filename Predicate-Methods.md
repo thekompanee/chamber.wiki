@@ -4,7 +4,7 @@ defined on them.  They work like so:
 ## '?' Predicates Check For Falsity
 
 This predicate returns `true` for anything except `false`, `nil`, or
-a non-existant key.
+a non-existent key.
 
 ```ruby
   Chamber.env.my_setting                    # => nil

@@ -39,8 +39,8 @@ This value is now safe to check into your version control.  Why?  Because no one
 (except your select few) have access to the private key.
 
 If Chamber has access to your private key when it's running, calling
-`Chamber.env.smtp.password` (in this example), will transparently decrypt the
-encrypted value into `s3cr3t`.
+`Chamber.dig!('smtp', 'password')` (in this example), will transparently decrypt
+the encrypted value into `s3cr3t`.
 
 ## Verifying Ownership
 

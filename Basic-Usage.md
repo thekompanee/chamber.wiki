@@ -14,11 +14,11 @@ smtp_username: 'my_username'
 smtp_password: 'my_password'
 ```
 
-From there you can access your settings by using the special `Chamber.env`
+From there you can access your settings by using the special `Chamber.dig`
 constant.
 
 ```ruby
-Chamber.env.smtp_password
+Chamber.dig('smtp_password')
 # => 'my_password'
 ```
 
@@ -44,7 +44,7 @@ which you still access the same way because Chamber handles the decryption for
 you:
 
 ```ruby
-Chamber.env.smtp_password
+Chamber.dig('smtp_password')
 # => 'my_password'
 ```
 

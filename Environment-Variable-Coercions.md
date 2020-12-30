@@ -38,8 +38,8 @@ problem with using an unset environment variable to mean "false" is:
 * It could be intented to be `nil` and not `false` (which are two different
   things)
 * It could truly be intented to be `false`
-* It could have been set to something like the string `'false'`, in which case the
-  above code would evaluate it to `true`.
+* It could have been set to something like the string `'false'`, in which case
+  the above code would evaluate it to `true`.
 * It could have been forgotten to have been set altogether (in other words, it
   _should_ be the string `'true'`, but we forgot to set it)
 
@@ -65,7 +65,7 @@ export MY_FEATURE_ENABLED="false"
 ```
 
 ```ruby
-if Chamber.env.my_feature.enabled?
+if Chamber.dig!('my_feature', 'enabled')
   # Do stuff with my feature
 end
 ```
@@ -83,7 +83,7 @@ processes that code:
    guide](Environment-Variables) it understands that we _actually_ want that
    value instead of what's in the YAML
 1. It sets `my_feature.enabled` to the `String` of `'false'`
-1. It looks at `Chamber.env.my_feature.enabled?` and because in Ruby, all
+1. It looks at `Chamber.dig!('my_feature', 'enabled')` and because in Ruby, all
    `String`s are "truthy", it evaluates it to `true` instead of the correct
    value of `false`
 
@@ -108,11 +108,11 @@ works just fine.  Let's look at the steps we missed from the previous example
 1. It sets `my_feature.enabled` to the `String` of `'false'`
 1. **It notices that the original value from the YAML file was a `Boolean` and
    converts the `String` `'false'` to the `Boolean` `false`**
-1. ~It looks at `Chamber.env.my_feature.enabled?` and because in Ruby, all
+1. ~It looks at `Chamber.dig!('my_feature', 'enabled')` and because in Ruby, all
    `String`s are "truthy", it evaluates it to `true` instead of the correct
    value of `false`~
-1. **It looks at `Chamber.env.my_feature.enabled?` and sees the value of `false`
-   and correctly evaluates the statement.**
+1. **It looks at `Chamber.dig!('my_feature', 'enabled')` and sees the value of
+   `false` and correctly evaluates the statement.**
 
 ## Chamber Coercion Types
 

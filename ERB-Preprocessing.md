@@ -27,7 +27,7 @@ at the time of boot.
 
 > **WARNING:** This _only_ happens _at boot_ when the YAML is parsed.  For
 > example in the YAML above, `Time.utc.iso8601` does _**not**_ get called each
-> time `Chamber.env.system.boot_time` is used.
+> time `Chamber.dig!('system', 'boot_time')` is used.
 
 ## Accessing Chamber Settings In Chamber Templates
 

@@ -58,9 +58,9 @@ When you run `chamber secure`, Chamber will see that it's part of the
 `production` namespace and use `.chamber.production.pub.pem` _instead of_
 `.chamber.pub.pem` to encrypt it.
 
-Similarly, when you access `Chamber.env.smtp.host` in your app, if it's running
-in `production`, Chamber will use `.chamber.production.pem` to decrypt it,
-(whereas if it's running in another environment, it'll use `.chamber.pem`).
+Similarly, when you access `Chamber.dig!('smtp', 'host')` in your app, if it's
+running in `production`, Chamber will use `.chamber.production.pem` to decrypt
+it, (whereas if it's running in another environment, it'll use `.chamber.pem`).
 
 ## Example: Encrypting Local Settings
 

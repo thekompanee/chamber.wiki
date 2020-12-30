@@ -33,7 +33,7 @@
     1. [Runtime Values](ERB-Preprocessing#runtime-values)
     1. [Dynamic Templating](ERB-Preprocessing#dynamic-templating)
 1. Accessing Settings
-    1. [Predicate Methods](Predicate-Methods)
+    1. [Dig](Dig)
 1. [Verifying Settings](Verifying-Settings)
 1. Namespaces
     1. [File-Based Namespaces](File-Based-Namespaces)
