@@ -52,6 +52,7 @@
     1. [Git Commit Hooks](Git-Commit-Hooks)
     1. [Heroku](Heroku)
     1. [TravisCI](TravisCI)
+    1. [Github Actions](Github-Actions)
     1. [CircleCI](CircleCI)
 1. Advanced Usage
     1. [Manually Specifying Settings Files](Manually-Specifying-Settings-Files)
