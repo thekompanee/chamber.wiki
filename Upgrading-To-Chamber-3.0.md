@@ -203,6 +203,41 @@ access the data in the structure when the user requests it.
 In Chamber 3.x, the same structure above would have `'my_symbol_key'` as the key
 for the value `'my_value'`.
 
+Limiting Complex Classes
+--------------------------------------------------------------------------------
+
+Ruby 3.1 now defaults the Psych YAML parser to "safe" mode.  By default, safe
+mode does not allow aliases or any objects other than:
+
+  * `TrueClass`
+  * `FalseClass`
+  * `NilClass`
+  * `Integer`
+  * `Float`
+  * `String`
+  * `Array`
+  * `Hash`
+
+Because Chamber is not supposed to be parsing user-provided YAML (read: YOU
+SHOULD BE VETTING EVERY YAML FILE CHANGE THAT IS MADE TO YOUR CHAMBER SETTINGS)
+I am relaxing those constraints a little bit, but I do think it is prudent not
+to allow _any and all_ classes to be loaded.
+
+As of Chamber 3.0 only the above classes will be able to be loaded in your
+settings files with the addition of:
+
+  * `Regexp`
+  * `Date`
+  * `Time`
+
+YAML aliases are also still supported.
+
+### What About Symbols?
+
+Symbols are a whole can of worms in Ruby and because of that and because we're
+removing Symbol access for the keys in Chamber 3.0 anyway, I've kept them
+restricted on load for values as well.
+
 "Zero" Dependencies
 --------------------------------------------------------------------------------
 
