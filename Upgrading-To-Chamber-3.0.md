@@ -104,30 +104,33 @@ users used.  As such, they have been removed from Chamber 3.x.
 If you absolutely require the knowledge of whether a key exists, you should use
 Ruby's built-in hash methods like `has_key?`.
 
-Requiring Ruby 2.1+
+Requiring Ruby 2.7+
 --------------------------------------------------------------------------------
 
 I don't technically consider removing older Ruby versions as a breaking change
-(this was introduced in `2.14.0`) however I'm adding it here for completeness.
+however I'm adding it here for completeness.
 
 Ruby 1.9.3 is, at this point over nine years old.  If some of you are on that
 version of Ruby, then `2.13.x` will likely serve you well for the foreseeable
 future.  However we've got to move on at some point and the benefits this
 brought to the codebase made it worth the change to me.
 
-### Zero Monkeypatching
+### Zero Monkeypatching (Native Methods)
 
 Although I always touted Chamber as a "zero monkeypatching" library, that wasn't
 technically true.  If the version of Ruby you were using didn't have
 `transform_keys` defined on the `Hash` class, it would inject that method onto
 it.  A very minor patch to be sure, but still, I loathe monkeypatching and think
-it's bad in all its forms.
+it's bad in all its forms.  Because Ruby 2.5.5 introduced a native
+`transform_keys` method, I can remove the monkeypatch.
+
+### Zero Monkeypatching (Refinements)
 
 Ruby 2.0 introduced refinements and even though they have their own problems,
 they are a good solution to allow Rubyists to inject code into core classes
 without it affecting the rest of the world.
 
-Since I was able to upgrade to Ruby 2.1, I was able to also inject some methods
+Since I was able to upgrade to Ruby 2.0+, I was able to also inject some methods
 that mimiced some of the things that `Hashie` gave me, without needing to use
 the gem.
 
