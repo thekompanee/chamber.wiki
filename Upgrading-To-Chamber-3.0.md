@@ -203,6 +203,9 @@ access the data in the structure when the user requests it.
 In Chamber 3.x, the same structure above would have `'my_symbol_key'` as the key
 for the value `'my_value'`.
 
+If you attempt to load settings with keys that are anything other than
+a `String`, you will receive a `Chamber::Errors::NonConformingKey` error.
+
 Limiting Complex Classes
 --------------------------------------------------------------------------------
 
