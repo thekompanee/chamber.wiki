@@ -108,6 +108,53 @@ The full `app.rb` example might look something like
 
 \# TODO
 
+## Gem Signing
+
+Because Chamber deals with your most sensitive information, I want to give my
+users as many tools as possible to keep their secrets safe.
+
+From 2.9.0 forward, I'll begin cryptographically signing each of my releases
+with my private key.  My public key will be [available on the repo](https://raw.github.com/thekompanee/chamber/master/certs/thekompanee.pem)
+for anyone to access at any time.
+
+There are only two steps required for you to securely install this gem:
+
+* Add my public key as a trusted certificate
+
+```
+gem cert --add <(curl -Ls https://raw.github.com/thekompanee/chamber/master/certs/thekompanee.pem)
+```
+
+* Install the gem by telling Rubygems to verify the signature
+
+```
+gem install chamber -P MediumSecurity
+```
+
+The `MediumSecurity` trust profile will verify signed gems, but allow the
+installation of unsigned dependencies (compared to `HighSecurity` which requires
+all dependencies to be signed as well).  Because Chamber depends on `thor` for
+its CLI commands, and `thor` is not signed, you cannot install Chamber with
+`HighSecurity`.  If you would like to do this, throw you support on the issue
+[here](https://github.com/rails/thor/issues/816).
+
+## Checksums
+
+In addition to signing each release, I'll commit the checksums for each release
+to the repo and they too will be publicly available.
+
+A simple `curl` command is all that's required to get the verifiable checksum
+for any release:
+
+```
+curl --silent https://raw.githubusercontent.com/thekompanee/chamber/master/checksum/chamber-2.9.1.gem.sha256
+
+=> 0deb7b68351eb9162c22575a2e8c36152cce2f45b7c273e276c943a62cc65e9c
+```
+
+Simply replace the version number with the version you'd like to verify and the
+extension with the algorithm you'd like to verify against.
+
 --------------------------------------------------------------------------------
 
 **Next Step:** [Basic Usage](Basic-Usage)
