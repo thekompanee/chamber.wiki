@@ -124,21 +124,4 @@ longer see what the values are.  If the existing values have already been
 encrypted with the default key, then anyone with the default key can still see
 them.
 
-> **WARNING:** If a value has been committed to the repo which you're trying to
-> hide from someone who has the default private key, there's nothing you can do.
-> They can always check out a commit before you introduced the namespaced key
-> and see what the values were at that point.
->
-> What you need to do is generate something new (new password, new API key, etc)
-> and then encrypt that new value with the namespaced key.
-
-But let's say you know what you're doing and you want all of your existing
-`production` values to be decryptable _only_ by the `production` private key.
-
-That's relatively easy.  All you have to do is re-secure your settings by
-running `chamber secure --resecure`.
-
-This step will decrypt everything and then re-encrypt everything.  Due to the
-fact that a `.chamber.production.pub.pem` file now exists, any `production`
-values will be re-encrypted using that key.  From that point on, the default key
-will no longer be able to decrypt them.
+For that you will need to [re-secure](Re-Securing) your settings.

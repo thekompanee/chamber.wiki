@@ -63,4 +63,5 @@
     1. [files](CLI-chamber-files)
     1. [sign](CLI-sign)
     1. [secure](CLI-chamber-secure)
+    1. [unsecure](CLI-chamber-unsecure)
     1. [compare](CLI-chamber-compare)
