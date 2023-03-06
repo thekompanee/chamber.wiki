@@ -1,7 +1,7 @@
 Making breaking changes in a library is never easy.  I know there are a ton of
 users out there that love Chamber and love it _exactly the way it is._  We have
 not had an intentional breaking change since Chamber was released as a 2.0
-_over seven years ago_.  Back then the number one hit song was "Wrecking Ball"
+_over nine years ago_.  Back then the number one hit song was "Wrecking Ball"
 by Miley Cyrus.
 
 So I hope you all will understand that the breaking changes are done with good
@@ -110,7 +110,7 @@ Requiring Ruby 2.7+
 I don't technically consider removing older Ruby versions as a breaking change
 however I'm adding it here for completeness.
 
-Ruby 1.9.3 is, at this point over nine years old.  If some of you are on that
+Ruby 1.9.3 is, at this point over eleven years old.  If some of you are on that
 version of Ruby, then `2.13.x` will likely serve you well for the foreseeable
 future.  However we've got to move on at some point and the benefits this
 brought to the codebase made it worth the change to me.
