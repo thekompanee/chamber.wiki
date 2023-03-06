@@ -41,6 +41,9 @@
     1. [Custom Namespaces](Custom-Namespaces)
 1. Environment Variables
     1. [Coercions](Environment-Variable-Coercions)
+1. Integrations
+    1. [Git Commit Hooks](Git-Commit-Hooks)
+    1. [Cloud Services](Cloud-Services)
 1. Encryption
     1. [Keypair Encryption](Keypair-Encryption)
     1. [What Keys Can Do](What-Keys-Can-Do)
@@ -48,12 +51,6 @@
     1. [Namespaced Key Pairs](Namespaced-Key-Pairs)
     1. [Re-Securing](Re-Securing)
     1. [Loading Keys from ENV](Loading-Keys-From-Environment-Variables)
-1. Integrations
-    1. [Git Commit Hooks](Git-Commit-Hooks)
-    1. [Heroku](Heroku)
-    1. [TravisCI](TravisCI)
-    1. [Github Actions](Github-Actions)
-    1. [CircleCI](CircleCI)
 1. Advanced Usage
     1. [Manually Specifying Settings Files](Manually-Specifying-Settings-Files)
     1. [Outputting Your Settings](Outputting-Your-Settings)
@@ -64,18 +61,6 @@
     1. [init](CLI-chamber-init)
     1. [show](CLI-chamber-show)
     1. [files](CLI-chamber-files)
-    1. [sign](https://github.com/thekompanee/chamber/wiki/CLI-sign)
+    1. [sign](CLI-sign)
     1. [secure](CLI-chamber-secure)
     1. [compare](CLI-chamber-compare)
-    1. [heroku](CLI-chamber-heroku)
-        1. [clear](CLI-chamber-heroku-clear)
-        1. [push](CLI-chamber-heroku-push)
-        1. [pull](CLI-chamber-heroku-pull)
-        1. [compare](CLI-chamber-heroku-compare)
-    1. travis
-        1. [secure](CLI-chamber-travis-secure)
-    1. [circleci](CLI-chamber-circleci)
-        1. [clear](CLI-chamber-circleci-clear)
-        1. [push](CLI-chamber-circleci-push)
-        1. [pull](CLI-chamber-circleci-pull)
-        1. [compare](CLI-chamber-circleci-compare)

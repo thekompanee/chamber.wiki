@@ -519,9 +519,6 @@ Chamber.dig!('smtp.username')
 # => "my_prod_username"
 ```
 
-> **Note:** If you want to get these secure settings on something like
-> [Heroku](Heroku), click the link for more information.
-
 ## Problem 5: Keeping Environments In Sync
 
 Even if you'd managed to solve the above problem without Chamber, you still have
@@ -533,15 +530,11 @@ This can cause `production` to go down.
 
 ## Solution 5: Part 1
 
-Chamber's CLI gives you powerful [comparison commands](CLI-chamber-compare) to
-allow you to compare against multiple different namespaces.  By default it just
-compares the keys, but you can also compare the values.
-
-This makes it extremely easy to see if you've missed something.
-
-Additionally, the [Heroku comparison tool](CLI-chamber-heroku-compare) allows
-you to compare any _local_ namespaces against what you have running on a remote
-Heroku app.
+Chamber provides a way to be able to set [_one_ environment
+variable](https://github.com/thekompanee/chamber/wiki/Loading-Keys-From-Environment-Variables)
+in each environment _one time_ and each time the app is deployed, _all_ the
+settings that existed on the developer's machine will exist on the environment.
+No syncing required.
 
 ## Solution 5: Part 2
 
@@ -556,6 +549,9 @@ Chamber provides a convenient solution in the form of a
 This hook will run `chamber compare` against a configurable set of namespaces
 any time a settings file is changed.  If the settings don't match, the commit
 will abort.
+
+Additionally, since Chamber 3.0, any attempts to access to non-existent key will
+result in a runtime error making any missed misconfigurations easy to spot.
 
 ## Problem 6: Inconsistent Local Settings
 

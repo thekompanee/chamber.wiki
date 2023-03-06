@@ -75,9 +75,8 @@ It's the difference of seconds versus minutes.
 
 > **Note:** Just make sure that you don't forget to make the same change in the
 > YAML files so that everyone has access to it.  However, it's always possible
-> to forget.  Check out [`chamber compare`](CLI-chamber-compare) and
-> [`chamber heroku compare`](CLI-chamber-heroku-compare) for tools that can
-> help.
+> to forget.  Check out [`chamber compare`](CLI-chamber-compare) for tools that
+> can help.
 
 ### Heroku Addon's Default Environment Variables
 

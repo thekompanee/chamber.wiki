@@ -104,6 +104,52 @@ users used.  As such, they have been removed from Chamber 3.x.
 If you absolutely require the knowledge of whether a key exists, you should use
 Ruby's built-in hash methods like `has_key?`.
 
+Removal Of Cloud Settings Integrations
+--------------------------------------------------------------------------------
+
+Ever since Chamber 1.0 it has had the ability to be able to push or pull
+settings from cloud environments such as Heroku and CircleCI.  This worked
+somewhat well at first, but became a maintenance burden.
+
+### Why Did It Get Removed?
+
+1. Testing Difficulties
+
+Automated tests for the cloud providers frequently failed due to changes in the
+APIs or issues with rotating test credentials.
+
+2. Lack of Use
+
+This integration was rarely used ever since Chamber added support for better
+alternatives (I will describe in a second) for this process.
+
+3. Code Complexity
+
+There was a surprisingly large amount of code that existed to support these
+integrations.
+
+4. Maintenance Burden
+
+For a feature that was rarely used, it had quite a lot of people submitting
+issues about it.  Additionally, if I wanted to support another service, I would
+have had to write custom code to integrate with that services API.  Considering
+my limited time, this wasn't going to work.
+
+### What Do We Do Instead?
+
+Fortunately Chamber has a _much_ better alternative to this. If you [send your
+private
+key](https://github.com/thekompanee/chamber/wiki/Loading-Keys-From-Environment-Variables#sending-your-private-keys)
+to your cloud service of choice, when Chamber loads, it will automatically
+decrypt the settings in your YAML files.
+
+What does this mean? A single push when you start your project and, unless you
+rotate your Chamber key, you never have to sync your settings ever again (as
+long as you push your YAML files to the service).
+
+I will do my best to keep that page up-to-date with new commands for new
+services.  Please submit a pull request if one is missing.
+
 Requiring Ruby 2.7+
 --------------------------------------------------------------------------------
 

@@ -1,4 +1,4 @@
-Chamber is the auto-encrypting, extremely organizable, Heroku-loving,
+Chamber is the auto-encrypting, extremely organizable, cloud service-loving,
 CLI-having, non-extra-repo-needing, non-Rails-specific-ing, CI-serving
 configuration management library.
 
@@ -33,21 +33,10 @@ Chamber is Copyright © 2014-2023 Jeff Felchner and Mark McEahern. It is free
 software, and may be redistributed under the terms specified in the
 [LICENSE][license] file.
 
-[accessing]:      https://github.com/thekompanee/chamber/wiki/Accessing-Settings
 [basic-usage]:    https://github.com/thekompanee/chamber/wiki/Basic-Usage
-[cli]:            https://github.com/thekompanee/chamber/wiki/CLI-Overview
-[commit-hook]:    https://github.com/thekompanee/chamber/wiki/Git-Commit-Hooks
 [comparison]:     https://github.com/thekompanee/chamber/wiki/Gem-Comparison
-[encryption]:     https://github.com/thekompanee/chamber/wiki/Encryption-Basics
-[env-vars]:       https://github.com/thekompanee/chamber/wiki/Environment-Variables
-[heroku]:         https://github.com/thekompanee/chamber/wiki/Heroku
-[inch]:           https://inch-ci.org/github/thekompanee/chamber
 [jeff-profile]:   https://github.com/jfelchner
 [kompanee-logo]:  https://kompanee-public-assets.s3.amazonaws.com/readmes/kompanee-horizontal-black.png
 [kompanee-site]:  http://www.thekompanee.com
 [license]:        https://github.com/thekompanee/chamber/blob/master/LICENSE.txt
 [mark-profile]:   https://github.com/m5rk
-[namespace-keys]: https://github.com/thekompanee/chamber/wiki/Namespaced-Key-Pairs
-[plain-ruby]:     https://github.com/thekompanee/chamber/wiki/Installation#in-a-ruby-project-or-ruby-gem
-[travis]:         https://github.com/thekompanee/chamber/wiki/TravisCI
-[wiki]:           https://github.com/thekompanee/chamber/wiki/
