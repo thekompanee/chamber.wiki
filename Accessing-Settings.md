@@ -1,5 +1,3 @@
-> **_Note:_** The entirety of the Wiki will use object notation for consistency.
-
 ## Just Getting Started?
 
 No problem.  Chamber gives you an object to access your settings.  You can start
