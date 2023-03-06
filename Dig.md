@@ -83,9 +83,9 @@ my_setting:
 ```
 
 ```ruby
-  Chamber.dig!('my_setting', 'my_inner_setting', 0, 'my_array_item') # => 'hello'
-  Chamber.dig!('my_setting', 'my_inner_setting', 2)                  # => nil
-  Chamber.dig!('my_setting', 'my_unknown_setting', 0)                # => nil
+  Chamber.dig('my_setting', 'my_inner_setting', 0, 'my_array_item') # => 'hello'
+  Chamber.dig('my_setting', 'my_inner_setting', 2)                  # => nil
+  Chamber.dig('my_setting', 'my_unknown_setting', 0)                # => nil
 ```
 
 [hash_dig]: https://docs.ruby-lang.org/en/2.4.0/Hash.html#method-i-dig
