@@ -56,4 +56,12 @@ EOF
 ```
 
 And then you have to remember to add a code snippet to your CircleCI
-configuration to make it convert the environment variable on launch.
+configuration:
+
+```yaml
+machine:
+  post:
+    - "echo 'IFS=\"|\" && export CHAMBER_KEY=\"$(echo -e $CHAMBER_KEY)\"' >> .circlerc"
+```
+
+to make it convert the environment variable on launch.
